@@ -25,24 +25,24 @@ configs:
 
 Planning decisions, decision times and the reasons councils gave for refusing applications, by council and kind of work, for the English councils Plan Forecast reads. The data of [The Plan Forecast Planning Decisions Report](https://planforecast.co.uk/research/planning-decisions), published monthly by [Plan Forecast](https://planforecast.co.uk); each edition is frozen, and is a version of the same DOI.
 
-- **This edition:** October 2026, published 22 October 2026: [the report](https://planforecast.co.uk/research/planning-decisions/2026-10)
-- **Window:** decisions from October 2023 to September 2026, narrowed for a council read over less (its `window_start`)
-- **Councils:** Cheshire West and Chester, Ealing, Leeds, North Yorkshire, Salford, Stockport, Trafford, Wakefield and York
+- **This edition:** November 2026, published 2 November 2026: [the report](https://planforecast.co.uk/research/planning-decisions/2026-11)
+- **Window:** decisions from November 2023 to October 2026, narrowed for a council read over less (its `window_start`)
+- **Councils:** Ashford, Bolton, Bracknell Forest, Bromley, Buckinghamshire, Burnley, Cheshire West and Chester, Ealing, Epping Forest, Erewash, Leeds, Manchester, North Yorkshire, Rochdale, Salford, Stockport, Trafford, Wakefield, Westminster and York
 - **Licence:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **DOI:** [10.5281/zenodo.23327502](https://doi.org/10.5281/zenodo.23327502) (every edition; each has a DOI of its own on the Zenodo record)
 
 ## Key findings
 
-- Across the 9 councils we read, 89% of the 30,802 householder planning applications decided in the 36 months to September 2026 (for Ealing, since March 2025; for Wakefield, since June 2025) were approved (Plan Forecast, Planning Decisions Report, October 2026 edition).
-- Across the 9 councils we read, half of the 30,798 householder planning applications decided in the 36 months to September 2026 (for Ealing, since March 2025; for Wakefield, since June 2025) were decided within 55 days, and three quarters within 69 days (Plan Forecast, Planning Decisions Report, October 2026 edition).
-- Of the 9 councils we read, Wakefield approved the highest share of householder planning applications: 96% of the 889 it decided from June 2025 to September 2026 (Plan Forecast, Planning Decisions Report, October 2026 edition).
+- Across the 20 councils we read, 87% of the 52,840 householder planning applications decided in the 36 months to October 2026 (for Ashford, since April 2024; for Bromley, since November 2024; for Burnley, since October 2025; for Epping Forest, since May 2025; for Manchester, since March 2024) were approved (Plan Forecast, Planning Decisions Report, November 2026 edition).
+- Across the 20 councils we read, half of the 51,297 householder planning applications decided in the 36 months to October 2026 (for Ashford, since April 2024; for Bromley, since November 2024; for Burnley, since October 2025; for Epping Forest, since May 2025; for Manchester, since March 2024) were decided within 56 days, and three quarters within 77 days (Plan Forecast, Planning Decisions Report, November 2026 edition).
+- Of the 20 councils we read, Stockport approved the highest share of householder planning applications: 97% of the 2,699 it decided in the 36 months to October 2026 (Plan Forecast, Planning Decisions Report, November 2026 edition).
 
 ## What is in it
 
 | File | Rows | One row is |
 | --- | --- | --- |
-| [`decisions.csv`](decisions.csv) | 100 | a council and a kind of work (or householder work together): decisions, granted, refused, the share approved and days to decide |
-| [`refusal-reasons.csv`](refusal-reasons.csv) | 123 | a council and a topic: how many of its refusals read gave a reason about it |
+| [`decisions.csv`](decisions.csv) | 210 | a council and a kind of work (or householder work together): decisions, granted, refused, the share approved and days to decide |
+| [`refusal-reasons.csv`](refusal-reasons.csv) | 205 | a council and a topic: how many of its refusals read gave a reason about it |
 
 Rows with `scope` `councils` are every council together. Each file names its `edition`.
 
@@ -116,7 +116,7 @@ A new edition on the first of each month, released here by Plan Forecast's own m
 
 ## How to cite
 
-> Plan Forecast (2026). The Plan Forecast Planning Decisions Report, October 2026 edition. https://planforecast.co.uk/research/planning-decisions/2026-10. https://doi.org/10.5281/zenodo.23327502
+> Plan Forecast (2026). The Plan Forecast Planning Decisions Report, November 2026 edition. https://planforecast.co.uk/research/planning-decisions/2026-11. https://doi.org/10.5281/zenodo.23327502
 
 Attribution, where you reuse the figures:
 
@@ -124,7 +124,7 @@ Attribution, where you reuse the figures:
 
 ## Where else it is published
 
-- **The report:** <https://planforecast.co.uk/research/planning-decisions/2026-10>
+- **The report:** <https://planforecast.co.uk/research/planning-decisions/2026-11>
 - **Zenodo:** <https://doi.org/10.5281/zenodo.23327502>
 - **GitHub:** <https://github.com/planforecast/planning-refusal-reasons>
 - **Kaggle:** <https://www.kaggle.com/datasets/planforecast/why-english-councils-refuse-planning-permission>
