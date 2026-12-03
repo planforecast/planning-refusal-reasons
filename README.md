@@ -4,26 +4,28 @@
 
 Planning decisions, decision times and the reasons councils gave for refusing applications, by council and kind of work, for the English councils Plan Forecast reads. The data of [The Plan Forecast Planning Decisions Report](https://planforecast.co.uk/research/planning-decisions), published monthly by [Plan Forecast](https://planforecast.co.uk); each edition is frozen, and is a version of the same DOI.
 
-- **This edition:** November 2026, published 2 November 2026: [the report](https://planforecast.co.uk/research/planning-decisions/2026-11)
-- **Window:** decisions from November 2023 to October 2026, narrowed for a council read over less (its `window_start`)
-- **Councils:** Ashford, Bolton, Bracknell Forest, Bromley, Buckinghamshire, Burnley, Cheshire West and Chester, Ealing, Epping Forest, Erewash, Leeds, Manchester, North Yorkshire, Rochdale, Salford, Stockport, Trafford, Wakefield, Westminster and York
+- **This edition:** December 2026, published 3 December 2026: [the report](https://planforecast.co.uk/research/planning-decisions/2026-12)
+- **Window:** decisions from December 2023 to November 2026, narrowed for a council read over less (its `window_start`)
+- **Councils:** Ashford, Bassetlaw, Bolton, Bracknell Forest, Brent, Brentwood, Bromley, Buckinghamshire, Burnley, Bury, Calderdale, Castle Point, Cheltenham, Cheshire West and Chester, Cotswold, County Durham, Croydon, Dacorum, Dartford, Doncaster, Dover, Ealing, East Hertfordshire, East Riding of Yorkshire, Enfield, Epping Forest, Epsom and Ewell, Erewash, Folkestone and Hythe, Gravesham, Guildford, Harborough, Haringey, Havant, Hertsmere, Huntingdonshire, Isle of Wight, Kingston upon Hull, Kingston upon Thames, Lambeth, Lancaster, Leeds, Lichfield, Lincoln, Luton, Manchester, Medway, Mid Sussex, Milton Keynes, Newark and Sherwood, Newham, North Hertfordshire, North Norfolk, North Somerset, North Yorkshire, Nottingham, Oadby and Wigston, Oldham, Plymouth, Reading, Reigate and Banstead, Rochdale, Rushcliffe, Rutland, Salford, Sevenoaks, Sheffield, Shropshire, Solihull, South Gloucestershire, Southampton, Southend-on-Sea, Southwark, Spelthorne, Stockport, Surrey Heath, Sutton, Swindon, Tameside, Teignbridge, Tendring, Test Valley, Three Rivers, Thurrock, Tonbridge and Malling, Tower Hamlets, Trafford, Wakefield, Warwick, Watford, West Lancashire, West Oxfordshire, West Suffolk, Westminster, Wigan, Woking, Wolverhampton, Wyre and York
 - **Licence:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **DOI:** [10.5281/zenodo.23327502](https://doi.org/10.5281/zenodo.23327502) (every edition; each has a DOI of its own on the Zenodo record)
 
 ## Key findings
 
-- Across the 20 councils we read, 87% of the 52,840 householder planning applications decided in the 36 months to October 2026 (for Ashford, since April 2024; for Bromley, since November 2024; for Burnley, since October 2025; for Epping Forest, since May 2025; for Manchester, since March 2024) were approved (Plan Forecast, Planning Decisions Report, November 2026 edition).
-- Across the 20 councils we read, half of the 51,297 householder planning applications decided in the 36 months to October 2026 (for Ashford, since April 2024; for Bromley, since November 2024; for Burnley, since October 2025; for Epping Forest, since May 2025; for Manchester, since March 2024) were decided within 56 days, and three quarters within 77 days (Plan Forecast, Planning Decisions Report, November 2026 edition).
-- Of the 20 councils we read, Stockport approved the highest share of householder planning applications: 97% of the 2,699 it decided in the 36 months to October 2026 (Plan Forecast, Planning Decisions Report, November 2026 edition).
+- 87% of the 166,182 householder applications decided were approved.
+- 66% were decided within 8 weeks of validation, the statutory time limit, and 16% on the 56th day itself.
+- The 13 councils in London approved 81%, the lowest of any region; in the 7 other regions of 3 or more councils the share ran from 86% to 91%.
 
 ## What is in it
 
 | File | Rows | One row is |
 | --- | --- | --- |
-| [`data/decisions.csv`](data/decisions.csv) | 210 | a council and a kind of work (or householder work together): decisions, granted, refused, the share approved and days to decide |
-| [`data/refusal-reasons.csv`](data/refusal-reasons.csv) | 205 | a council and a topic: how many of its refusals read gave a reason about it |
+| [`data/decisions.csv`](data/decisions.csv) | 1,009 | a council and a kind of work (or householder work together): decisions, granted, refused, the share approved and days to decide |
+| [`data/refusal-reasons.csv`](data/refusal-reasons.csv) | 1,089 | a council and a topic: how many of its refusals read gave a reason about it |
+| [`data/decision-days.csv`](data/decision-days.csv) | 181 | a number of days to decide: how many householder decisions took it |
+| [`data/monthly.csv`](data/monthly.csv) | 38 | a month (or one of the last two years) of householder work over the councils read the whole window |
 
-Rows with `scope` `councils` are every council together. Each file names its `edition`.
+Rows with `scope` `councils` are every council together, and `region` one ONS region's councils together. Each file names its `edition`.
 
 ## What is deliberately not in it
 
@@ -45,6 +47,11 @@ Counts only. No application reference, address, postcode, coordinates, proposal 
 | `timed` | Granted and refused with sound dates: what the days rest on |
 | `p25_days`, `median_days`, `p75_days` | Days from validation (or receipt) to decision: each a day some decision took; empty where fewer than 30 were timed |
 | `held_back` | `true` where fewer than 30 were granted or refused, so the share approved is empty; `decisions` counts withdrawals too |
+| `region` | The council's ONS region (from schema 2); for `scope` `region`, the region the row sums |
+| `within_8_weeks` | Of `timed`, decided within 56 days, the statutory time for a householder application (agreed extensions of time are not on the registers) |
+| `within_8_weeks_percent`, `within_8_weeks_low_percent`, `within_8_weeks_high_percent` | That share of `timed`, and its 95% Wilson interval |
+| `dates_share_percent` | `timed` of granted and refused: the decisions whose register gives usable dates |
+| `dates_short` | `true` under 50%: the council's days are flagged and it is not ranked on speed |
 
 Kinds of work:
 
@@ -89,13 +96,28 @@ A council appears only where at least 30 of its refusals, and half of them, were
 | `insufficient_information` | Insufficient information |
 | `other` | Other |
 
+From schema 2 the refusals are householder refusals, the same applications as `decisions.csv`'s householder rows, so a council's `refusals` equals its householder `refused`. Rows with `scope` `region` are a region's councils read enough to say, the region in `lpa_name`.
+
+## `decision-days.csv`
+
+Householder decisions granted or refused with sound dates, by `days_to_decide` (from validation, or receipt, to decision); `180+` is every decision of 180 days or more. `decisions` sums to the `timed` of the householder row with `scope` `councils`.
+
+## `monthly.csv`
+
+Householder work over the councils read for the whole window (`panel_councils`, the same in every row), so a council added never reads as a trend: one row a month decided (`period` `month`), then `last_12_months` and `previous_12_months`. The columns mean what they do in `decisions.csv`. The latest month may still fill in as registers list decisions late.
+
+## Schema versions
+
+- **1** (October to December 2026): `decisions.csv` and `refusal-reasons.csv`; refusals over the kinds a homeowner's work is classed as.
+- **2** (from January 2027): `decisions.csv` gains its last seven columns and `region` rows; refusals are householder refusals; listed building and conservation area consents are counted in neither file; `decision-days.csv` and `monthly.csv` are added. Earlier columns are unchanged and in the same order.
+
 ## Updates
 
 A new edition on the first of each month, released here by Plan Forecast's own machine: the files, this README and a GitHub release, from which Zenodo makes a new version of the DOI. Earlier editions stay on the Zenodo record and at their own addresses on the site.
 
 ## How to cite
 
-> Plan Forecast (2026). The Plan Forecast Planning Decisions Report, November 2026 edition. https://planforecast.co.uk/research/planning-decisions/2026-11. https://doi.org/10.5281/zenodo.23327502
+> Plan Forecast (2026). The Plan Forecast Planning Decisions Report, December 2026 edition. https://planforecast.co.uk/research/planning-decisions/2026-12. https://doi.org/10.5281/zenodo.23327502
 
 Attribution, where you reuse the figures:
 
@@ -103,7 +125,7 @@ Attribution, where you reuse the figures:
 
 ## Where else it is published
 
-- **The report:** <https://planforecast.co.uk/research/planning-decisions/2026-11>
+- **The report:** <https://planforecast.co.uk/research/planning-decisions/2026-12>
 - **Zenodo:** <https://doi.org/10.5281/zenodo.23327502>
 - **GitHub:** <https://github.com/planforecast/planning-refusal-reasons>
 - **Kaggle:** <https://www.kaggle.com/datasets/planforecast/why-english-councils-refuse-planning-permission>

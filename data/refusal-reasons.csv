@@ -1,206 +1,1090 @@
 edition,scope,lpa_name,lpa_ons_code,window_start,window_end,refusals,refusals_read,topic,refusals_citing_topic,share_percent
-2026-11,council,Ashford,E07000105,2024-04-01,2026-10-31,145,141,design_character,56,40
-2026-11,council,Ashford,E07000105,2024-04-01,2026-10-31,145,141,heritage,44,31
-2026-11,council,Ashford,E07000105,2024-04-01,2026-10-31,145,141,permitted_development,30,21
-2026-11,council,Ashford,E07000105,2024-04-01,2026-10-31,145,141,trees_landscape_ecology,19,13
-2026-11,council,Ashford,E07000105,2024-04-01,2026-10-31,145,141,highway_parking,17,12
-2026-11,council,Ashford,E07000105,2024-04-01,2026-10-31,145,141,insufficient_information,15,11
-2026-11,council,Ashford,E07000105,2024-04-01,2026-10-31,145,141,green_belt_open_countryside,13,9
-2026-11,council,Ashford,E07000105,2024-04-01,2026-10-31,145,141,living_conditions_future_occupiers,10,7
-2026-11,council,Ashford,E07000105,2024-04-01,2026-10-31,145,141,residential_amenity,9,6
-2026-11,council,Ashford,E07000105,2024-04-01,2026-10-31,145,141,principle_of_development,5,4
-2026-11,council,Ashford,E07000105,2024-04-01,2026-10-31,145,141,flood_drainage,3,2
-2026-11,council,Ashford,E07000105,2024-04-01,2026-10-31,145,141,other,2,1
-2026-11,council,Ashford,E07000105,2024-04-01,2026-10-31,145,141,neighbouring_land_use_conflict,1,1
-2026-11,council,Bolton,E08000001,2023-11-01,2026-10-31,240,229,design_character,180,79
-2026-11,council,Bolton,E08000001,2023-11-01,2026-10-31,240,229,residential_amenity,73,32
-2026-11,council,Bolton,E08000001,2023-11-01,2026-10-31,240,229,insufficient_information,35,15
-2026-11,council,Bolton,E08000001,2023-11-01,2026-10-31,240,229,green_belt_open_countryside,13,6
-2026-11,council,Bolton,E08000001,2023-11-01,2026-10-31,240,229,highway_parking,10,4
-2026-11,council,Bolton,E08000001,2023-11-01,2026-10-31,240,229,principle_of_development,8,3
-2026-11,council,Bolton,E08000001,2023-11-01,2026-10-31,240,229,living_conditions_future_occupiers,6,3
-2026-11,council,Bolton,E08000001,2023-11-01,2026-10-31,240,229,heritage,5,2
-2026-11,council,Bolton,E08000001,2023-11-01,2026-10-31,240,229,trees_landscape_ecology,5,2
-2026-11,council,Bolton,E08000001,2023-11-01,2026-10-31,240,229,permitted_development,1,0
-2026-11,council,Bracknell Forest,E06000036,2023-11-01,2026-10-31,52,47,highway_parking,18,38
-2026-11,council,Bracknell Forest,E06000036,2023-11-01,2026-10-31,52,47,design_character,16,34
-2026-11,council,Bracknell Forest,E06000036,2023-11-01,2026-10-31,52,47,trees_landscape_ecology,15,32
-2026-11,council,Bracknell Forest,E06000036,2023-11-01,2026-10-31,52,47,green_belt_open_countryside,13,28
-2026-11,council,Bracknell Forest,E06000036,2023-11-01,2026-10-31,52,47,insufficient_information,5,11
-2026-11,council,Bracknell Forest,E06000036,2023-11-01,2026-10-31,52,47,flood_drainage,3,6
-2026-11,council,Bracknell Forest,E06000036,2023-11-01,2026-10-31,52,47,heritage,3,6
-2026-11,council,Bracknell Forest,E06000036,2023-11-01,2026-10-31,52,47,living_conditions_future_occupiers,3,6
-2026-11,council,Bracknell Forest,E06000036,2023-11-01,2026-10-31,52,47,permitted_development,3,6
-2026-11,council,Bracknell Forest,E06000036,2023-11-01,2026-10-31,52,47,other,3,6
-2026-11,council,Bracknell Forest,E06000036,2023-11-01,2026-10-31,52,47,residential_amenity,2,4
-2026-11,council,Bromley,E09000006,2024-11-01,2026-10-31,773,760,design_character,547,72
-2026-11,council,Bromley,E09000006,2024-11-01,2026-10-31,773,760,residential_amenity,250,33
-2026-11,council,Bromley,E09000006,2024-11-01,2026-10-31,773,760,green_belt_open_countryside,55,7
-2026-11,council,Bromley,E09000006,2024-11-01,2026-10-31,773,760,living_conditions_future_occupiers,46,6
-2026-11,council,Bromley,E09000006,2024-11-01,2026-10-31,773,760,heritage,27,4
-2026-11,council,Bromley,E09000006,2024-11-01,2026-10-31,773,760,permitted_development,25,3
-2026-11,council,Bromley,E09000006,2024-11-01,2026-10-31,773,760,trees_landscape_ecology,25,3
-2026-11,council,Bromley,E09000006,2024-11-01,2026-10-31,773,760,highway_parking,24,3
-2026-11,council,Bromley,E09000006,2024-11-01,2026-10-31,773,760,insufficient_information,23,3
-2026-11,council,Bromley,E09000006,2024-11-01,2026-10-31,773,760,flood_drainage,6,1
-2026-11,council,Bromley,E09000006,2024-11-01,2026-10-31,773,760,principle_of_development,3,0
-2026-11,council,Buckinghamshire,E06000060,2023-11-01,2026-10-31,1352,1337,design_character,671,50
-2026-11,council,Buckinghamshire,E06000060,2023-11-01,2026-10-31,1352,1337,insufficient_information,260,19
-2026-11,council,Buckinghamshire,E06000060,2023-11-01,2026-10-31,1352,1337,residential_amenity,259,19
-2026-11,council,Buckinghamshire,E06000060,2023-11-01,2026-10-31,1352,1337,green_belt_open_countryside,203,15
-2026-11,council,Buckinghamshire,E06000060,2023-11-01,2026-10-31,1352,1337,trees_landscape_ecology,186,14
-2026-11,council,Buckinghamshire,E06000060,2023-11-01,2026-10-31,1352,1337,heritage,171,13
-2026-11,council,Buckinghamshire,E06000060,2023-11-01,2026-10-31,1352,1337,permitted_development,160,12
-2026-11,council,Buckinghamshire,E06000060,2023-11-01,2026-10-31,1352,1337,highway_parking,84,6
-2026-11,council,Buckinghamshire,E06000060,2023-11-01,2026-10-31,1352,1337,living_conditions_future_occupiers,39,3
-2026-11,council,Buckinghamshire,E06000060,2023-11-01,2026-10-31,1352,1337,flood_drainage,17,1
-2026-11,council,Buckinghamshire,E06000060,2023-11-01,2026-10-31,1352,1337,principle_of_development,11,1
-2026-11,council,Buckinghamshire,E06000060,2023-11-01,2026-10-31,1352,1337,other,3,0
-2026-11,council,Cheshire West and Chester,E06000050,2023-11-01,2026-10-31,202,199,design_character,139,70
-2026-11,council,Cheshire West and Chester,E06000050,2023-11-01,2026-10-31,202,199,green_belt_open_countryside,52,26
-2026-11,council,Cheshire West and Chester,E06000050,2023-11-01,2026-10-31,202,199,residential_amenity,50,25
-2026-11,council,Cheshire West and Chester,E06000050,2023-11-01,2026-10-31,202,199,heritage,19,10
-2026-11,council,Cheshire West and Chester,E06000050,2023-11-01,2026-10-31,202,199,insufficient_information,16,8
-2026-11,council,Cheshire West and Chester,E06000050,2023-11-01,2026-10-31,202,199,principle_of_development,8,4
-2026-11,council,Cheshire West and Chester,E06000050,2023-11-01,2026-10-31,202,199,trees_landscape_ecology,7,4
-2026-11,council,Cheshire West and Chester,E06000050,2023-11-01,2026-10-31,202,199,permitted_development,5,3
-2026-11,council,Cheshire West and Chester,E06000050,2023-11-01,2026-10-31,202,199,highway_parking,4,2
-2026-11,council,Cheshire West and Chester,E06000050,2023-11-01,2026-10-31,202,199,flood_drainage,3,2
-2026-11,council,Cheshire West and Chester,E06000050,2023-11-01,2026-10-31,202,199,living_conditions_future_occupiers,3,2
-2026-11,council,Ealing,E09000009,2023-11-01,2026-10-31,754,711,design_character,353,50
-2026-11,council,Ealing,E09000009,2023-11-01,2026-10-31,754,711,permitted_development,198,28
-2026-11,council,Ealing,E09000009,2023-11-01,2026-10-31,754,711,residential_amenity,172,24
-2026-11,council,Ealing,E09000009,2023-11-01,2026-10-31,754,711,living_conditions_future_occupiers,133,19
-2026-11,council,Ealing,E09000009,2023-11-01,2026-10-31,754,711,heritage,55,8
-2026-11,council,Ealing,E09000009,2023-11-01,2026-10-31,754,711,insufficient_information,43,6
-2026-11,council,Ealing,E09000009,2023-11-01,2026-10-31,754,711,highway_parking,38,5
-2026-11,council,Ealing,E09000009,2023-11-01,2026-10-31,754,711,trees_landscape_ecology,10,1
-2026-11,council,Ealing,E09000009,2023-11-01,2026-10-31,754,711,principle_of_development,7,1
-2026-11,council,Ealing,E09000009,2023-11-01,2026-10-31,754,711,flood_drainage,3,0
-2026-11,council,Ealing,E09000009,2023-11-01,2026-10-31,754,711,other,3,0
-2026-11,council,Ealing,E09000009,2023-11-01,2026-10-31,754,711,green_belt_open_countryside,2,0
-2026-11,council,Epping Forest,E07000072,2025-05-01,2026-10-31,265,249,design_character,166,67
-2026-11,council,Epping Forest,E07000072,2025-05-01,2026-10-31,265,249,green_belt_open_countryside,73,29
-2026-11,council,Epping Forest,E07000072,2025-05-01,2026-10-31,265,249,residential_amenity,49,20
-2026-11,council,Epping Forest,E07000072,2025-05-01,2026-10-31,265,249,insufficient_information,45,18
-2026-11,council,Epping Forest,E07000072,2025-05-01,2026-10-31,265,249,heritage,41,16
-2026-11,council,Epping Forest,E07000072,2025-05-01,2026-10-31,265,249,living_conditions_future_occupiers,15,6
-2026-11,council,Epping Forest,E07000072,2025-05-01,2026-10-31,265,249,highway_parking,13,5
-2026-11,council,Epping Forest,E07000072,2025-05-01,2026-10-31,265,249,trees_landscape_ecology,12,5
-2026-11,council,Epping Forest,E07000072,2025-05-01,2026-10-31,265,249,principle_of_development,6,2
-2026-11,council,Epping Forest,E07000072,2025-05-01,2026-10-31,265,249,flood_drainage,3,1
-2026-11,council,Epping Forest,E07000072,2025-05-01,2026-10-31,265,249,permitted_development,3,1
-2026-11,council,Epping Forest,E07000072,2025-05-01,2026-10-31,265,249,other,1,0
-2026-11,council,Leeds,E08000035,2023-11-01,2026-10-31,985,976,design_character,680,70
-2026-11,council,Leeds,E08000035,2023-11-01,2026-10-31,985,976,residential_amenity,322,33
-2026-11,council,Leeds,E08000035,2023-11-01,2026-10-31,985,976,highway_parking,77,8
-2026-11,council,Leeds,E08000035,2023-11-01,2026-10-31,985,976,trees_landscape_ecology,74,8
-2026-11,council,Leeds,E08000035,2023-11-01,2026-10-31,985,976,green_belt_open_countryside,63,6
-2026-11,council,Leeds,E08000035,2023-11-01,2026-10-31,985,976,heritage,50,5
-2026-11,council,Leeds,E08000035,2023-11-01,2026-10-31,985,976,living_conditions_future_occupiers,49,5
-2026-11,council,Leeds,E08000035,2023-11-01,2026-10-31,985,976,insufficient_information,46,5
-2026-11,council,Leeds,E08000035,2023-11-01,2026-10-31,985,976,permitted_development,38,4
-2026-11,council,Leeds,E08000035,2023-11-01,2026-10-31,985,976,flood_drainage,6,1
-2026-11,council,Leeds,E08000035,2023-11-01,2026-10-31,985,976,principle_of_development,3,0
-2026-11,council,Manchester,E08000003,2024-03-01,2026-10-31,191,186,design_character,130,70
-2026-11,council,Manchester,E08000003,2024-03-01,2026-10-31,191,186,residential_amenity,94,51
-2026-11,council,Manchester,E08000003,2024-03-01,2026-10-31,191,186,living_conditions_future_occupiers,25,13
-2026-11,council,Manchester,E08000003,2024-03-01,2026-10-31,191,186,insufficient_information,20,11
-2026-11,council,Manchester,E08000003,2024-03-01,2026-10-31,191,186,highway_parking,16,9
-2026-11,council,Manchester,E08000003,2024-03-01,2026-10-31,191,186,heritage,6,3
-2026-11,council,Manchester,E08000003,2024-03-01,2026-10-31,191,186,principle_of_development,6,3
-2026-11,council,Manchester,E08000003,2024-03-01,2026-10-31,191,186,flood_drainage,1,1
-2026-11,council,Manchester,E08000003,2024-03-01,2026-10-31,191,186,trees_landscape_ecology,1,1
-2026-11,council,North Yorkshire,E06000065,2023-11-01,2026-10-31,385,373,design_character,190,51
-2026-11,council,North Yorkshire,E06000065,2023-11-01,2026-10-31,385,373,residential_amenity,97,26
-2026-11,council,North Yorkshire,E06000065,2023-11-01,2026-10-31,385,373,heritage,82,22
-2026-11,council,North Yorkshire,E06000065,2023-11-01,2026-10-31,385,373,green_belt_open_countryside,76,20
-2026-11,council,North Yorkshire,E06000065,2023-11-01,2026-10-31,385,373,highway_parking,34,9
-2026-11,council,North Yorkshire,E06000065,2023-11-01,2026-10-31,385,373,insufficient_information,34,9
-2026-11,council,North Yorkshire,E06000065,2023-11-01,2026-10-31,385,373,permitted_development,27,7
-2026-11,council,North Yorkshire,E06000065,2023-11-01,2026-10-31,385,373,principle_of_development,24,6
-2026-11,council,North Yorkshire,E06000065,2023-11-01,2026-10-31,385,373,trees_landscape_ecology,19,5
-2026-11,council,North Yorkshire,E06000065,2023-11-01,2026-10-31,385,373,living_conditions_future_occupiers,16,4
-2026-11,council,North Yorkshire,E06000065,2023-11-01,2026-10-31,385,373,flood_drainage,13,3
-2026-11,council,Rochdale,E08000005,2023-11-01,2026-10-31,159,154,design_character,97,63
-2026-11,council,Rochdale,E08000005,2023-11-01,2026-10-31,159,154,residential_amenity,59,38
-2026-11,council,Rochdale,E08000005,2023-11-01,2026-10-31,159,154,living_conditions_future_occupiers,13,8
-2026-11,council,Rochdale,E08000005,2023-11-01,2026-10-31,159,154,insufficient_information,12,8
-2026-11,council,Rochdale,E08000005,2023-11-01,2026-10-31,159,154,permitted_development,12,8
-2026-11,council,Rochdale,E08000005,2023-11-01,2026-10-31,159,154,green_belt_open_countryside,9,6
-2026-11,council,Rochdale,E08000005,2023-11-01,2026-10-31,159,154,highway_parking,6,4
-2026-11,council,Rochdale,E08000005,2023-11-01,2026-10-31,159,154,trees_landscape_ecology,5,3
-2026-11,council,Rochdale,E08000005,2023-11-01,2026-10-31,159,154,heritage,4,3
-2026-11,council,Rochdale,E08000005,2023-11-01,2026-10-31,159,154,principle_of_development,3,2
-2026-11,council,Salford,E08000006,2023-11-01,2026-10-31,121,120,design_character,68,57
-2026-11,council,Salford,E08000006,2023-11-01,2026-10-31,121,120,residential_amenity,50,42
-2026-11,council,Salford,E08000006,2023-11-01,2026-10-31,121,120,living_conditions_future_occupiers,14,12
-2026-11,council,Salford,E08000006,2023-11-01,2026-10-31,121,120,insufficient_information,11,9
-2026-11,council,Salford,E08000006,2023-11-01,2026-10-31,121,120,heritage,8,7
-2026-11,council,Salford,E08000006,2023-11-01,2026-10-31,121,120,permitted_development,7,6
-2026-11,council,Salford,E08000006,2023-11-01,2026-10-31,121,120,trees_landscape_ecology,7,6
-2026-11,council,Salford,E08000006,2023-11-01,2026-10-31,121,120,highway_parking,5,4
-2026-11,council,Salford,E08000006,2023-11-01,2026-10-31,121,120,green_belt_open_countryside,4,3
-2026-11,council,Salford,E08000006,2023-11-01,2026-10-31,121,120,flood_drainage,2,2
-2026-11,council,Salford,E08000006,2023-11-01,2026-10-31,121,120,neighbouring_land_use_conflict,1,1
-2026-11,council,Stockport,E08000007,2023-11-01,2026-10-31,89,83,design_character,36,43
-2026-11,council,Stockport,E08000007,2023-11-01,2026-10-31,89,83,residential_amenity,28,34
-2026-11,council,Stockport,E08000007,2023-11-01,2026-10-31,89,83,heritage,19,23
-2026-11,council,Stockport,E08000007,2023-11-01,2026-10-31,89,83,living_conditions_future_occupiers,7,8
-2026-11,council,Stockport,E08000007,2023-11-01,2026-10-31,89,83,permitted_development,6,7
-2026-11,council,Stockport,E08000007,2023-11-01,2026-10-31,89,83,green_belt_open_countryside,4,5
-2026-11,council,Stockport,E08000007,2023-11-01,2026-10-31,89,83,highway_parking,4,5
-2026-11,council,Stockport,E08000007,2023-11-01,2026-10-31,89,83,insufficient_information,2,2
-2026-11,council,Trafford,E08000009,2023-11-01,2026-10-31,433,430,design_character,315,73
-2026-11,council,Trafford,E08000009,2023-11-01,2026-10-31,433,430,residential_amenity,141,33
-2026-11,council,Trafford,E08000009,2023-11-01,2026-10-31,433,430,heritage,54,13
-2026-11,council,Trafford,E08000009,2023-11-01,2026-10-31,433,430,permitted_development,34,8
-2026-11,council,Trafford,E08000009,2023-11-01,2026-10-31,433,430,living_conditions_future_occupiers,12,3
-2026-11,council,Trafford,E08000009,2023-11-01,2026-10-31,433,430,highway_parking,7,2
-2026-11,council,Trafford,E08000009,2023-11-01,2026-10-31,433,430,trees_landscape_ecology,7,2
-2026-11,council,Trafford,E08000009,2023-11-01,2026-10-31,433,430,insufficient_information,6,1
-2026-11,council,Wakefield,E08000036,2023-11-01,2026-10-31,123,120,design_character,70,58
-2026-11,council,Wakefield,E08000036,2023-11-01,2026-10-31,123,120,residential_amenity,40,33
-2026-11,council,Wakefield,E08000036,2023-11-01,2026-10-31,123,120,green_belt_open_countryside,22,18
-2026-11,council,Wakefield,E08000036,2023-11-01,2026-10-31,123,120,living_conditions_future_occupiers,13,11
-2026-11,council,Wakefield,E08000036,2023-11-01,2026-10-31,123,120,highway_parking,12,10
-2026-11,council,Wakefield,E08000036,2023-11-01,2026-10-31,123,120,insufficient_information,12,10
-2026-11,council,Wakefield,E08000036,2023-11-01,2026-10-31,123,120,heritage,10,8
-2026-11,council,Wakefield,E08000036,2023-11-01,2026-10-31,123,120,trees_landscape_ecology,5,4
-2026-11,council,Wakefield,E08000036,2023-11-01,2026-10-31,123,120,flood_drainage,4,3
-2026-11,council,Wakefield,E08000036,2023-11-01,2026-10-31,123,120,principle_of_development,1,1
-2026-11,council,Westminster,E09000033,2023-11-01,2026-10-31,342,339,heritage,139,41
-2026-11,council,Westminster,E09000033,2023-11-01,2026-10-31,342,339,design_character,127,37
-2026-11,council,Westminster,E09000033,2023-11-01,2026-10-31,342,339,insufficient_information,81,24
-2026-11,council,Westminster,E09000033,2023-11-01,2026-10-31,342,339,residential_amenity,43,13
-2026-11,council,Westminster,E09000033,2023-11-01,2026-10-31,342,339,living_conditions_future_occupiers,15,4
-2026-11,council,Westminster,E09000033,2023-11-01,2026-10-31,342,339,flood_drainage,11,3
-2026-11,council,Westminster,E09000033,2023-11-01,2026-10-31,342,339,principle_of_development,11,3
-2026-11,council,Westminster,E09000033,2023-11-01,2026-10-31,342,339,trees_landscape_ecology,11,3
-2026-11,council,Westminster,E09000033,2023-11-01,2026-10-31,342,339,permitted_development,10,3
-2026-11,council,Westminster,E09000033,2023-11-01,2026-10-31,342,339,highway_parking,5,1
-2026-11,council,Westminster,E09000033,2023-11-01,2026-10-31,342,339,other,1,0
-2026-11,council,York,E06000014,2023-11-01,2026-10-31,220,219,design_character,146,67
-2026-11,council,York,E06000014,2023-11-01,2026-10-31,220,219,residential_amenity,58,26
-2026-11,council,York,E06000014,2023-11-01,2026-10-31,220,219,highway_parking,28,13
-2026-11,council,York,E06000014,2023-11-01,2026-10-31,220,219,green_belt_open_countryside,26,12
-2026-11,council,York,E06000014,2023-11-01,2026-10-31,220,219,heritage,20,9
-2026-11,council,York,E06000014,2023-11-01,2026-10-31,220,219,living_conditions_future_occupiers,11,5
-2026-11,council,York,E06000014,2023-11-01,2026-10-31,220,219,insufficient_information,5,2
-2026-11,council,York,E06000014,2023-11-01,2026-10-31,220,219,trees_landscape_ecology,4,2
-2026-11,council,York,E06000014,2023-11-01,2026-10-31,220,219,flood_drainage,3,1
-2026-11,council,York,E06000014,2023-11-01,2026-10-31,220,219,principle_of_development,3,1
-2026-11,council,York,E06000014,2023-11-01,2026-10-31,220,219,permitted_development,2,1
-2026-11,councils,,,2023-11-01,2026-10-31,6831,6673,design_character,3987,60
-2026-11,councils,,,2023-11-01,2026-10-31,6831,6673,residential_amenity,1796,27
-2026-11,councils,,,2023-11-01,2026-10-31,6831,6673,heritage,757,11
-2026-11,councils,,,2023-11-01,2026-10-31,6831,6673,insufficient_information,671,10
-2026-11,councils,,,2023-11-01,2026-10-31,6831,6673,green_belt_open_countryside,628,9
-2026-11,councils,,,2023-11-01,2026-10-31,6831,6673,permitted_development,561,8
-2026-11,councils,,,2023-11-01,2026-10-31,6831,6673,living_conditions_future_occupiers,430,6
-2026-11,councils,,,2023-11-01,2026-10-31,6831,6673,trees_landscape_ecology,412,6
-2026-11,councils,,,2023-11-01,2026-10-31,6831,6673,highway_parking,402,6
-2026-11,councils,,,2023-11-01,2026-10-31,6831,6673,principle_of_development,99,1
-2026-11,councils,,,2023-11-01,2026-10-31,6831,6673,flood_drainage,78,1
-2026-11,councils,,,2023-11-01,2026-10-31,6831,6673,other,13,0
-2026-11,councils,,,2023-11-01,2026-10-31,6831,6673,neighbouring_land_use_conflict,2,0
+2026-12,council,Ashford,E07000105,2023-12-01,2026-11-30,113,111,design_character,48,43
+2026-12,council,Ashford,E07000105,2023-12-01,2026-11-30,113,111,heritage,45,41
+2026-12,council,Ashford,E07000105,2023-12-01,2026-11-30,113,111,permitted_development,12,11
+2026-12,council,Ashford,E07000105,2023-12-01,2026-11-30,113,111,highway_parking,11,10
+2026-12,council,Ashford,E07000105,2023-12-01,2026-11-30,113,111,residential_amenity,9,8
+2026-12,council,Ashford,E07000105,2023-12-01,2026-11-30,113,111,living_conditions_future_occupiers,6,5
+2026-12,council,Ashford,E07000105,2023-12-01,2026-11-30,113,111,trees_landscape_ecology,6,5
+2026-12,council,Ashford,E07000105,2023-12-01,2026-11-30,113,111,green_belt_open_countryside,5,5
+2026-12,council,Ashford,E07000105,2023-12-01,2026-11-30,113,111,insufficient_information,4,4
+2026-12,council,Ashford,E07000105,2023-12-01,2026-11-30,113,111,principle_of_development,2,2
+2026-12,council,Ashford,E07000105,2023-12-01,2026-11-30,113,111,other,1,1
+2026-12,council,Bassetlaw,E07000171,2024-08-01,2026-11-30,80,76,design_character,59,78
+2026-12,council,Bassetlaw,E07000171,2024-08-01,2026-11-30,80,76,residential_amenity,26,34
+2026-12,council,Bassetlaw,E07000171,2024-08-01,2026-11-30,80,76,heritage,19,25
+2026-12,council,Bassetlaw,E07000171,2024-08-01,2026-11-30,80,76,highway_parking,16,21
+2026-12,council,Bassetlaw,E07000171,2024-08-01,2026-11-30,80,76,living_conditions_future_occupiers,8,11
+2026-12,council,Bassetlaw,E07000171,2024-08-01,2026-11-30,80,76,green_belt_open_countryside,7,9
+2026-12,council,Bassetlaw,E07000171,2024-08-01,2026-11-30,80,76,insufficient_information,7,9
+2026-12,council,Bassetlaw,E07000171,2024-08-01,2026-11-30,80,76,principle_of_development,6,8
+2026-12,council,Bassetlaw,E07000171,2024-08-01,2026-11-30,80,76,flood_drainage,4,5
+2026-12,council,Bassetlaw,E07000171,2024-08-01,2026-11-30,80,76,permitted_development,3,4
+2026-12,council,Bassetlaw,E07000171,2024-08-01,2026-11-30,80,76,trees_landscape_ecology,3,4
+2026-12,council,Bolton,E08000001,2023-12-01,2026-11-30,242,239,design_character,191,80
+2026-12,council,Bolton,E08000001,2023-12-01,2026-11-30,242,239,residential_amenity,74,31
+2026-12,council,Bolton,E08000001,2023-12-01,2026-11-30,242,239,insufficient_information,30,13
+2026-12,council,Bolton,E08000001,2023-12-01,2026-11-30,242,239,green_belt_open_countryside,12,5
+2026-12,council,Bolton,E08000001,2023-12-01,2026-11-30,242,239,living_conditions_future_occupiers,12,5
+2026-12,council,Bolton,E08000001,2023-12-01,2026-11-30,242,239,highway_parking,9,4
+2026-12,council,Bolton,E08000001,2023-12-01,2026-11-30,242,239,trees_landscape_ecology,6,3
+2026-12,council,Bolton,E08000001,2023-12-01,2026-11-30,242,239,heritage,5,2
+2026-12,council,Bolton,E08000001,2023-12-01,2026-11-30,242,239,flood_drainage,1,0
+2026-12,council,Bolton,E08000001,2023-12-01,2026-11-30,242,239,permitted_development,1,0
+2026-12,council,Bolton,E08000001,2023-12-01,2026-11-30,242,239,principle_of_development,1,0
+2026-12,council,Bracknell Forest,E06000036,2023-12-01,2026-11-30,44,39,highway_parking,16,41
+2026-12,council,Bracknell Forest,E06000036,2023-12-01,2026-11-30,44,39,design_character,15,38
+2026-12,council,Bracknell Forest,E06000036,2023-12-01,2026-11-30,44,39,trees_landscape_ecology,11,28
+2026-12,council,Bracknell Forest,E06000036,2023-12-01,2026-11-30,44,39,green_belt_open_countryside,7,18
+2026-12,council,Bracknell Forest,E06000036,2023-12-01,2026-11-30,44,39,living_conditions_future_occupiers,5,13
+2026-12,council,Bracknell Forest,E06000036,2023-12-01,2026-11-30,44,39,insufficient_information,4,10
+2026-12,council,Bracknell Forest,E06000036,2023-12-01,2026-11-30,44,39,residential_amenity,4,10
+2026-12,council,Bracknell Forest,E06000036,2023-12-01,2026-11-30,44,39,permitted_development,3,8
+2026-12,council,Bracknell Forest,E06000036,2023-12-01,2026-11-30,44,39,flood_drainage,2,5
+2026-12,council,Bracknell Forest,E06000036,2023-12-01,2026-11-30,44,39,heritage,2,5
+2026-12,council,Bracknell Forest,E06000036,2023-12-01,2026-11-30,44,39,other,2,5
+2026-12,council,Bracknell Forest,E06000036,2023-12-01,2026-11-30,44,39,principle_of_development,2,5
+2026-12,council,Bracknell Forest,E06000036,2023-12-01,2026-11-30,44,39,neighbouring_land_use_conflict,1,3
+2026-12,council,Brent,E09000005,2023-12-01,2026-11-30,941,896,design_character,424,47
+2026-12,council,Brent,E09000005,2023-12-01,2026-11-30,941,896,residential_amenity,339,38
+2026-12,council,Brent,E09000005,2023-12-01,2026-11-30,941,896,insufficient_information,222,25
+2026-12,council,Brent,E09000005,2023-12-01,2026-11-30,941,896,permitted_development,174,19
+2026-12,council,Brent,E09000005,2023-12-01,2026-11-30,941,896,living_conditions_future_occupiers,163,18
+2026-12,council,Brent,E09000005,2023-12-01,2026-11-30,941,896,highway_parking,104,12
+2026-12,council,Brent,E09000005,2023-12-01,2026-11-30,941,896,trees_landscape_ecology,50,6
+2026-12,council,Brent,E09000005,2023-12-01,2026-11-30,941,896,principle_of_development,44,5
+2026-12,council,Brent,E09000005,2023-12-01,2026-11-30,941,896,heritage,29,3
+2026-12,council,Brent,E09000005,2023-12-01,2026-11-30,941,896,flood_drainage,23,3
+2026-12,council,Brent,E09000005,2023-12-01,2026-11-30,941,896,other,9,1
+2026-12,council,Brentwood,E07000068,2023-12-01,2026-11-30,194,190,design_character,136,72
+2026-12,council,Brentwood,E07000068,2023-12-01,2026-11-30,194,190,residential_amenity,44,23
+2026-12,council,Brentwood,E07000068,2023-12-01,2026-11-30,194,190,green_belt_open_countryside,33,17
+2026-12,council,Brentwood,E07000068,2023-12-01,2026-11-30,194,190,insufficient_information,19,10
+2026-12,council,Brentwood,E07000068,2023-12-01,2026-11-30,194,190,heritage,14,7
+2026-12,council,Brentwood,E07000068,2023-12-01,2026-11-30,194,190,permitted_development,12,6
+2026-12,council,Brentwood,E07000068,2023-12-01,2026-11-30,194,190,highway_parking,8,4
+2026-12,council,Brentwood,E07000068,2023-12-01,2026-11-30,194,190,living_conditions_future_occupiers,7,4
+2026-12,council,Brentwood,E07000068,2023-12-01,2026-11-30,194,190,principle_of_development,1,1
+2026-12,council,Brentwood,E07000068,2023-12-01,2026-11-30,194,190,trees_landscape_ecology,1,1
+2026-12,council,Bromley,E09000006,2023-12-01,2026-11-30,1056,1045,design_character,732,70
+2026-12,council,Bromley,E09000006,2023-12-01,2026-11-30,1056,1045,residential_amenity,361,35
+2026-12,council,Bromley,E09000006,2023-12-01,2026-11-30,1056,1045,green_belt_open_countryside,80,8
+2026-12,council,Bromley,E09000006,2023-12-01,2026-11-30,1056,1045,living_conditions_future_occupiers,68,7
+2026-12,council,Bromley,E09000006,2023-12-01,2026-11-30,1056,1045,heritage,39,4
+2026-12,council,Bromley,E09000006,2023-12-01,2026-11-30,1056,1045,trees_landscape_ecology,38,4
+2026-12,council,Bromley,E09000006,2023-12-01,2026-11-30,1056,1045,insufficient_information,35,3
+2026-12,council,Bromley,E09000006,2023-12-01,2026-11-30,1056,1045,highway_parking,34,3
+2026-12,council,Bromley,E09000006,2023-12-01,2026-11-30,1056,1045,permitted_development,20,2
+2026-12,council,Bromley,E09000006,2023-12-01,2026-11-30,1056,1045,flood_drainage,7,1
+2026-12,council,Bromley,E09000006,2023-12-01,2026-11-30,1056,1045,principle_of_development,6,1
+2026-12,council,Buckinghamshire,E06000060,2023-12-01,2026-11-30,1233,1231,design_character,615,50
+2026-12,council,Buckinghamshire,E06000060,2023-12-01,2026-11-30,1233,1231,residential_amenity,242,20
+2026-12,council,Buckinghamshire,E06000060,2023-12-01,2026-11-30,1233,1231,insufficient_information,234,19
+2026-12,council,Buckinghamshire,E06000060,2023-12-01,2026-11-30,1233,1231,green_belt_open_countryside,168,14
+2026-12,council,Buckinghamshire,E06000060,2023-12-01,2026-11-30,1233,1231,trees_landscape_ecology,157,13
+2026-12,council,Buckinghamshire,E06000060,2023-12-01,2026-11-30,1233,1231,permitted_development,154,13
+2026-12,council,Buckinghamshire,E06000060,2023-12-01,2026-11-30,1233,1231,heritage,144,12
+2026-12,council,Buckinghamshire,E06000060,2023-12-01,2026-11-30,1233,1231,highway_parking,69,6
+2026-12,council,Buckinghamshire,E06000060,2023-12-01,2026-11-30,1233,1231,living_conditions_future_occupiers,32,3
+2026-12,council,Buckinghamshire,E06000060,2023-12-01,2026-11-30,1233,1231,principle_of_development,11,1
+2026-12,council,Buckinghamshire,E06000060,2023-12-01,2026-11-30,1233,1231,flood_drainage,9,1
+2026-12,council,Buckinghamshire,E06000060,2023-12-01,2026-11-30,1233,1231,other,1,0
+2026-12,council,Bury,E08000002,2025-04-01,2026-11-30,33,33,design_character,22,67
+2026-12,council,Bury,E08000002,2025-04-01,2026-11-30,33,33,residential_amenity,14,42
+2026-12,council,Bury,E08000002,2025-04-01,2026-11-30,33,33,highway_parking,7,21
+2026-12,council,Bury,E08000002,2025-04-01,2026-11-30,33,33,insufficient_information,5,15
+2026-12,council,Bury,E08000002,2025-04-01,2026-11-30,33,33,heritage,2,6
+2026-12,council,Bury,E08000002,2025-04-01,2026-11-30,33,33,living_conditions_future_occupiers,2,6
+2026-12,council,Bury,E08000002,2025-04-01,2026-11-30,33,33,green_belt_open_countryside,1,3
+2026-12,council,Calderdale,E08000033,2023-12-01,2026-11-30,184,175,design_character,127,73
+2026-12,council,Calderdale,E08000033,2023-12-01,2026-11-30,184,175,residential_amenity,51,29
+2026-12,council,Calderdale,E08000033,2023-12-01,2026-11-30,184,175,green_belt_open_countryside,39,22
+2026-12,council,Calderdale,E08000033,2023-12-01,2026-11-30,184,175,heritage,27,15
+2026-12,council,Calderdale,E08000033,2023-12-01,2026-11-30,184,175,insufficient_information,13,7
+2026-12,council,Calderdale,E08000033,2023-12-01,2026-11-30,184,175,highway_parking,12,7
+2026-12,council,Calderdale,E08000033,2023-12-01,2026-11-30,184,175,flood_drainage,5,3
+2026-12,council,Calderdale,E08000033,2023-12-01,2026-11-30,184,175,principle_of_development,5,3
+2026-12,council,Calderdale,E08000033,2023-12-01,2026-11-30,184,175,living_conditions_future_occupiers,3,2
+2026-12,council,Calderdale,E08000033,2023-12-01,2026-11-30,184,175,permitted_development,1,1
+2026-12,council,Calderdale,E08000033,2023-12-01,2026-11-30,184,175,trees_landscape_ecology,1,1
+2026-12,council,Castle Point,E07000069,2023-12-01,2026-11-30,150,149,design_character,96,64
+2026-12,council,Castle Point,E07000069,2023-12-01,2026-11-30,150,149,living_conditions_future_occupiers,41,28
+2026-12,council,Castle Point,E07000069,2023-12-01,2026-11-30,150,149,residential_amenity,32,21
+2026-12,council,Castle Point,E07000069,2023-12-01,2026-11-30,150,149,green_belt_open_countryside,12,8
+2026-12,council,Castle Point,E07000069,2023-12-01,2026-11-30,150,149,highway_parking,12,8
+2026-12,council,Castle Point,E07000069,2023-12-01,2026-11-30,150,149,permitted_development,10,7
+2026-12,council,Castle Point,E07000069,2023-12-01,2026-11-30,150,149,insufficient_information,8,5
+2026-12,council,Castle Point,E07000069,2023-12-01,2026-11-30,150,149,flood_drainage,3,2
+2026-12,council,Castle Point,E07000069,2023-12-01,2026-11-30,150,149,trees_landscape_ecology,3,2
+2026-12,council,Castle Point,E07000069,2023-12-01,2026-11-30,150,149,other,1,1
+2026-12,council,Castle Point,E07000069,2023-12-01,2026-11-30,150,149,principle_of_development,1,1
+2026-12,council,Cheltenham,E07000078,2023-12-01,2026-11-30,40,34,design_character,24,71
+2026-12,council,Cheltenham,E07000078,2023-12-01,2026-11-30,40,34,residential_amenity,10,29
+2026-12,council,Cheltenham,E07000078,2023-12-01,2026-11-30,40,34,heritage,7,21
+2026-12,council,Cheltenham,E07000078,2023-12-01,2026-11-30,40,34,insufficient_information,3,9
+2026-12,council,Cheltenham,E07000078,2023-12-01,2026-11-30,40,34,trees_landscape_ecology,3,9
+2026-12,council,Cheltenham,E07000078,2023-12-01,2026-11-30,40,34,highway_parking,2,6
+2026-12,council,Cheltenham,E07000078,2023-12-01,2026-11-30,40,34,flood_drainage,1,3
+2026-12,council,Cheltenham,E07000078,2023-12-01,2026-11-30,40,34,living_conditions_future_occupiers,1,3
+2026-12,council,Cheshire West and Chester,E06000050,2023-12-01,2026-11-30,162,159,design_character,123,77
+2026-12,council,Cheshire West and Chester,E06000050,2023-12-01,2026-11-30,162,159,residential_amenity,39,25
+2026-12,council,Cheshire West and Chester,E06000050,2023-12-01,2026-11-30,162,159,green_belt_open_countryside,36,23
+2026-12,council,Cheshire West and Chester,E06000050,2023-12-01,2026-11-30,162,159,heritage,11,7
+2026-12,council,Cheshire West and Chester,E06000050,2023-12-01,2026-11-30,162,159,insufficient_information,9,6
+2026-12,council,Cheshire West and Chester,E06000050,2023-12-01,2026-11-30,162,159,permitted_development,6,4
+2026-12,council,Cheshire West and Chester,E06000050,2023-12-01,2026-11-30,162,159,trees_landscape_ecology,5,3
+2026-12,council,Cheshire West and Chester,E06000050,2023-12-01,2026-11-30,162,159,living_conditions_future_occupiers,4,3
+2026-12,council,Cheshire West and Chester,E06000050,2023-12-01,2026-11-30,162,159,highway_parking,3,2
+2026-12,council,Cheshire West and Chester,E06000050,2023-12-01,2026-11-30,162,159,principle_of_development,3,2
+2026-12,council,Cheshire West and Chester,E06000050,2023-12-01,2026-11-30,162,159,neighbouring_land_use_conflict,1,1
+2026-12,council,Cheshire West and Chester,E06000050,2023-12-01,2026-11-30,162,159,flood_drainage,1,1
+2026-12,council,Cotswold,E07000079,2023-12-01,2026-11-30,98,97,heritage,50,52
+2026-12,council,Cotswold,E07000079,2023-12-01,2026-11-30,98,97,design_character,41,42
+2026-12,council,Cotswold,E07000079,2023-12-01,2026-11-30,98,97,insufficient_information,23,24
+2026-12,council,Cotswold,E07000079,2023-12-01,2026-11-30,98,97,residential_amenity,18,19
+2026-12,council,Cotswold,E07000079,2023-12-01,2026-11-30,98,97,flood_drainage,4,4
+2026-12,council,Cotswold,E07000079,2023-12-01,2026-11-30,98,97,living_conditions_future_occupiers,4,4
+2026-12,council,Cotswold,E07000079,2023-12-01,2026-11-30,98,97,trees_landscape_ecology,4,4
+2026-12,council,Cotswold,E07000079,2023-12-01,2026-11-30,98,97,green_belt_open_countryside,3,3
+2026-12,council,Cotswold,E07000079,2023-12-01,2026-11-30,98,97,highway_parking,1,1
+2026-12,council,County Durham,E06000047,2023-12-01,2026-11-30,52,52,design_character,23,44
+2026-12,council,County Durham,E06000047,2023-12-01,2026-11-30,52,52,residential_amenity,15,29
+2026-12,council,County Durham,E06000047,2023-12-01,2026-11-30,52,52,green_belt_open_countryside,7,13
+2026-12,council,County Durham,E06000047,2023-12-01,2026-11-30,52,52,highway_parking,7,13
+2026-12,council,County Durham,E06000047,2023-12-01,2026-11-30,52,52,trees_landscape_ecology,5,10
+2026-12,council,County Durham,E06000047,2023-12-01,2026-11-30,52,52,heritage,4,8
+2026-12,council,County Durham,E06000047,2023-12-01,2026-11-30,52,52,insufficient_information,4,8
+2026-12,council,County Durham,E06000047,2023-12-01,2026-11-30,52,52,living_conditions_future_occupiers,3,6
+2026-12,council,County Durham,E06000047,2023-12-01,2026-11-30,52,52,neighbouring_land_use_conflict,1,2
+2026-12,council,County Durham,E06000047,2023-12-01,2026-11-30,52,52,permitted_development,1,2
+2026-12,council,County Durham,E06000047,2023-12-01,2026-11-30,52,52,principle_of_development,1,2
+2026-12,council,Croydon,E09000008,2023-12-01,2026-11-30,723,716,design_character,392,55
+2026-12,council,Croydon,E09000008,2023-12-01,2026-11-30,723,716,residential_amenity,295,41
+2026-12,council,Croydon,E09000008,2023-12-01,2026-11-30,723,716,insufficient_information,233,33
+2026-12,council,Croydon,E09000008,2023-12-01,2026-11-30,723,716,highway_parking,212,30
+2026-12,council,Croydon,E09000008,2023-12-01,2026-11-30,723,716,living_conditions_future_occupiers,182,25
+2026-12,council,Croydon,E09000008,2023-12-01,2026-11-30,723,716,trees_landscape_ecology,66,9
+2026-12,council,Croydon,E09000008,2023-12-01,2026-11-30,723,716,permitted_development,42,6
+2026-12,council,Croydon,E09000008,2023-12-01,2026-11-30,723,716,principle_of_development,39,5
+2026-12,council,Croydon,E09000008,2023-12-01,2026-11-30,723,716,heritage,33,5
+2026-12,council,Croydon,E09000008,2023-12-01,2026-11-30,723,716,flood_drainage,26,4
+2026-12,council,Croydon,E09000008,2023-12-01,2026-11-30,723,716,green_belt_open_countryside,7,1
+2026-12,council,Croydon,E09000008,2023-12-01,2026-11-30,723,716,other,7,1
+2026-12,council,Dacorum,E07000096,2023-12-01,2026-11-30,180,179,design_character,88,49
+2026-12,council,Dacorum,E07000096,2023-12-01,2026-11-30,180,179,green_belt_open_countryside,48,27
+2026-12,council,Dacorum,E07000096,2023-12-01,2026-11-30,180,179,residential_amenity,34,19
+2026-12,council,Dacorum,E07000096,2023-12-01,2026-11-30,180,179,insufficient_information,32,18
+2026-12,council,Dacorum,E07000096,2023-12-01,2026-11-30,180,179,heritage,25,14
+2026-12,council,Dacorum,E07000096,2023-12-01,2026-11-30,180,179,highway_parking,16,9
+2026-12,council,Dacorum,E07000096,2023-12-01,2026-11-30,180,179,permitted_development,11,6
+2026-12,council,Dacorum,E07000096,2023-12-01,2026-11-30,180,179,living_conditions_future_occupiers,9,5
+2026-12,council,Dacorum,E07000096,2023-12-01,2026-11-30,180,179,trees_landscape_ecology,9,5
+2026-12,council,Dacorum,E07000096,2023-12-01,2026-11-30,180,179,flood_drainage,4,2
+2026-12,council,Dacorum,E07000096,2023-12-01,2026-11-30,180,179,principle_of_development,1,1
+2026-12,council,Dartford,E07000107,2023-12-01,2026-11-30,231,210,design_character,98,47
+2026-12,council,Dartford,E07000107,2023-12-01,2026-11-30,231,210,residential_amenity,95,45
+2026-12,council,Dartford,E07000107,2023-12-01,2026-11-30,231,210,permitted_development,30,14
+2026-12,council,Dartford,E07000107,2023-12-01,2026-11-30,231,210,green_belt_open_countryside,17,8
+2026-12,council,Dartford,E07000107,2023-12-01,2026-11-30,231,210,living_conditions_future_occupiers,9,4
+2026-12,council,Dartford,E07000107,2023-12-01,2026-11-30,231,210,highway_parking,8,4
+2026-12,council,Dartford,E07000107,2023-12-01,2026-11-30,231,210,insufficient_information,8,4
+2026-12,council,Dartford,E07000107,2023-12-01,2026-11-30,231,210,heritage,4,2
+2026-12,council,Dartford,E07000107,2023-12-01,2026-11-30,231,210,principle_of_development,2,1
+2026-12,council,Dartford,E07000107,2023-12-01,2026-11-30,231,210,trees_landscape_ecology,2,1
+2026-12,council,Doncaster,E08000017,2023-12-01,2026-11-30,85,69,design_character,40,58
+2026-12,council,Doncaster,E08000017,2023-12-01,2026-11-30,85,69,residential_amenity,21,30
+2026-12,council,Doncaster,E08000017,2023-12-01,2026-11-30,85,69,highway_parking,15,22
+2026-12,council,Doncaster,E08000017,2023-12-01,2026-11-30,85,69,living_conditions_future_occupiers,9,13
+2026-12,council,Doncaster,E08000017,2023-12-01,2026-11-30,85,69,heritage,8,12
+2026-12,council,Doncaster,E08000017,2023-12-01,2026-11-30,85,69,insufficient_information,7,10
+2026-12,council,Doncaster,E08000017,2023-12-01,2026-11-30,85,69,trees_landscape_ecology,6,9
+2026-12,council,Doncaster,E08000017,2023-12-01,2026-11-30,85,69,flood_drainage,4,6
+2026-12,council,Doncaster,E08000017,2023-12-01,2026-11-30,85,69,green_belt_open_countryside,4,6
+2026-12,council,Doncaster,E08000017,2023-12-01,2026-11-30,85,69,permitted_development,2,3
+2026-12,council,Dover,E07000108,2023-12-01,2026-11-30,46,44,design_character,24,55
+2026-12,council,Dover,E07000108,2023-12-01,2026-11-30,46,44,heritage,17,39
+2026-12,council,Dover,E07000108,2023-12-01,2026-11-30,46,44,residential_amenity,7,16
+2026-12,council,Dover,E07000108,2023-12-01,2026-11-30,46,44,trees_landscape_ecology,3,7
+2026-12,council,Dover,E07000108,2023-12-01,2026-11-30,46,44,highway_parking,1,2
+2026-12,council,Dover,E07000108,2023-12-01,2026-11-30,46,44,insufficient_information,1,2
+2026-12,council,Dover,E07000108,2023-12-01,2026-11-30,46,44,living_conditions_future_occupiers,1,2
+2026-12,council,Dover,E07000108,2023-12-01,2026-11-30,46,44,principle_of_development,1,2
+2026-12,council,Ealing,E09000009,2023-12-01,2026-11-30,752,720,design_character,355,49
+2026-12,council,Ealing,E09000009,2023-12-01,2026-11-30,752,720,permitted_development,195,27
+2026-12,council,Ealing,E09000009,2023-12-01,2026-11-30,752,720,residential_amenity,177,25
+2026-12,council,Ealing,E09000009,2023-12-01,2026-11-30,752,720,living_conditions_future_occupiers,153,21
+2026-12,council,Ealing,E09000009,2023-12-01,2026-11-30,752,720,heritage,55,8
+2026-12,council,Ealing,E09000009,2023-12-01,2026-11-30,752,720,insufficient_information,47,7
+2026-12,council,Ealing,E09000009,2023-12-01,2026-11-30,752,720,highway_parking,40,6
+2026-12,council,Ealing,E09000009,2023-12-01,2026-11-30,752,720,principle_of_development,8,1
+2026-12,council,Ealing,E09000009,2023-12-01,2026-11-30,752,720,trees_landscape_ecology,7,1
+2026-12,council,Ealing,E09000009,2023-12-01,2026-11-30,752,720,other,4,1
+2026-12,council,Ealing,E09000009,2023-12-01,2026-11-30,752,720,flood_drainage,2,0
+2026-12,council,Ealing,E09000009,2023-12-01,2026-11-30,752,720,green_belt_open_countryside,2,0
+2026-12,council,East Hertfordshire,E07000242,2023-12-01,2026-11-30,379,373,design_character,222,60
+2026-12,council,East Hertfordshire,E07000242,2023-12-01,2026-11-30,379,373,green_belt_open_countryside,96,26
+2026-12,council,East Hertfordshire,E07000242,2023-12-01,2026-11-30,379,373,residential_amenity,56,15
+2026-12,council,East Hertfordshire,E07000242,2023-12-01,2026-11-30,379,373,insufficient_information,46,12
+2026-12,council,East Hertfordshire,E07000242,2023-12-01,2026-11-30,379,373,heritage,43,12
+2026-12,council,East Hertfordshire,E07000242,2023-12-01,2026-11-30,379,373,permitted_development,23,6
+2026-12,council,East Hertfordshire,E07000242,2023-12-01,2026-11-30,379,373,trees_landscape_ecology,23,6
+2026-12,council,East Hertfordshire,E07000242,2023-12-01,2026-11-30,379,373,highway_parking,14,4
+2026-12,council,East Hertfordshire,E07000242,2023-12-01,2026-11-30,379,373,living_conditions_future_occupiers,13,3
+2026-12,council,East Hertfordshire,E07000242,2023-12-01,2026-11-30,379,373,principle_of_development,9,2
+2026-12,council,East Hertfordshire,E07000242,2023-12-01,2026-11-30,379,373,flood_drainage,4,1
+2026-12,council,East Hertfordshire,E07000242,2023-12-01,2026-11-30,379,373,other,1,0
+2026-12,council,East Riding of Yorkshire,E06000011,2023-12-01,2026-11-30,182,182,design_character,112,62
+2026-12,council,East Riding of Yorkshire,E06000011,2023-12-01,2026-11-30,182,182,residential_amenity,58,32
+2026-12,council,East Riding of Yorkshire,E06000011,2023-12-01,2026-11-30,182,182,heritage,25,14
+2026-12,council,East Riding of Yorkshire,E06000011,2023-12-01,2026-11-30,182,182,highway_parking,14,8
+2026-12,council,East Riding of Yorkshire,E06000011,2023-12-01,2026-11-30,182,182,trees_landscape_ecology,10,5
+2026-12,council,East Riding of Yorkshire,E06000011,2023-12-01,2026-11-30,182,182,flood_drainage,9,5
+2026-12,council,East Riding of Yorkshire,E06000011,2023-12-01,2026-11-30,182,182,insufficient_information,8,4
+2026-12,council,East Riding of Yorkshire,E06000011,2023-12-01,2026-11-30,182,182,green_belt_open_countryside,6,3
+2026-12,council,East Riding of Yorkshire,E06000011,2023-12-01,2026-11-30,182,182,living_conditions_future_occupiers,4,2
+2026-12,council,East Riding of Yorkshire,E06000011,2023-12-01,2026-11-30,182,182,permitted_development,2,1
+2026-12,council,East Riding of Yorkshire,E06000011,2023-12-01,2026-11-30,182,182,principle_of_development,1,1
+2026-12,council,Enfield,E09000010,2023-12-01,2026-11-30,785,779,design_character,376,48
+2026-12,council,Enfield,E09000010,2023-12-01,2026-11-30,785,779,residential_amenity,315,40
+2026-12,council,Enfield,E09000010,2023-12-01,2026-11-30,785,779,flood_drainage,142,18
+2026-12,council,Enfield,E09000010,2023-12-01,2026-11-30,785,779,living_conditions_future_occupiers,91,12
+2026-12,council,Enfield,E09000010,2023-12-01,2026-11-30,785,779,heritage,49,6
+2026-12,council,Enfield,E09000010,2023-12-01,2026-11-30,785,779,highway_parking,45,6
+2026-12,council,Enfield,E09000010,2023-12-01,2026-11-30,785,779,insufficient_information,43,6
+2026-12,council,Enfield,E09000010,2023-12-01,2026-11-30,785,779,trees_landscape_ecology,21,3
+2026-12,council,Enfield,E09000010,2023-12-01,2026-11-30,785,779,permitted_development,19,2
+2026-12,council,Enfield,E09000010,2023-12-01,2026-11-30,785,779,principle_of_development,9,1
+2026-12,council,Enfield,E09000010,2023-12-01,2026-11-30,785,779,green_belt_open_countryside,1,0
+2026-12,council,Enfield,E09000010,2023-12-01,2026-11-30,785,779,other,1,0
+2026-12,council,Epping Forest,E07000072,2023-12-01,2026-11-30,527,503,design_character,336,67
+2026-12,council,Epping Forest,E07000072,2023-12-01,2026-11-30,527,503,residential_amenity,134,27
+2026-12,council,Epping Forest,E07000072,2023-12-01,2026-11-30,527,503,green_belt_open_countryside,118,23
+2026-12,council,Epping Forest,E07000072,2023-12-01,2026-11-30,527,503,heritage,81,16
+2026-12,council,Epping Forest,E07000072,2023-12-01,2026-11-30,527,503,insufficient_information,80,16
+2026-12,council,Epping Forest,E07000072,2023-12-01,2026-11-30,527,503,trees_landscape_ecology,28,6
+2026-12,council,Epping Forest,E07000072,2023-12-01,2026-11-30,527,503,highway_parking,19,4
+2026-12,council,Epping Forest,E07000072,2023-12-01,2026-11-30,527,503,living_conditions_future_occupiers,16,3
+2026-12,council,Epping Forest,E07000072,2023-12-01,2026-11-30,527,503,principle_of_development,5,1
+2026-12,council,Epping Forest,E07000072,2023-12-01,2026-11-30,527,503,flood_drainage,3,1
+2026-12,council,Epping Forest,E07000072,2023-12-01,2026-11-30,527,503,other,2,0
+2026-12,council,Epping Forest,E07000072,2023-12-01,2026-11-30,527,503,permitted_development,1,0
+2026-12,council,Epsom and Ewell,E07000208,2023-12-01,2026-11-30,148,148,design_character,98,66
+2026-12,council,Epsom and Ewell,E07000208,2023-12-01,2026-11-30,148,148,residential_amenity,47,32
+2026-12,council,Epsom and Ewell,E07000208,2023-12-01,2026-11-30,148,148,trees_landscape_ecology,35,24
+2026-12,council,Epsom and Ewell,E07000208,2023-12-01,2026-11-30,148,148,heritage,21,14
+2026-12,council,Epsom and Ewell,E07000208,2023-12-01,2026-11-30,148,148,insufficient_information,18,12
+2026-12,council,Epsom and Ewell,E07000208,2023-12-01,2026-11-30,148,148,highway_parking,17,11
+2026-12,council,Epsom and Ewell,E07000208,2023-12-01,2026-11-30,148,148,living_conditions_future_occupiers,16,11
+2026-12,council,Epsom and Ewell,E07000208,2023-12-01,2026-11-30,148,148,green_belt_open_countryside,10,7
+2026-12,council,Epsom and Ewell,E07000208,2023-12-01,2026-11-30,148,148,flood_drainage,7,5
+2026-12,council,Epsom and Ewell,E07000208,2023-12-01,2026-11-30,148,148,permitted_development,3,2
+2026-12,council,Epsom and Ewell,E07000208,2023-12-01,2026-11-30,148,148,principle_of_development,2,1
+2026-12,council,Folkestone and Hythe,E07000112,2023-12-01,2026-11-30,125,114,design_character,86,75
+2026-12,council,Folkestone and Hythe,E07000112,2023-12-01,2026-11-30,125,114,residential_amenity,27,24
+2026-12,council,Folkestone and Hythe,E07000112,2023-12-01,2026-11-30,125,114,insufficient_information,12,11
+2026-12,council,Folkestone and Hythe,E07000112,2023-12-01,2026-11-30,125,114,heritage,10,9
+2026-12,council,Folkestone and Hythe,E07000112,2023-12-01,2026-11-30,125,114,living_conditions_future_occupiers,5,4
+2026-12,council,Folkestone and Hythe,E07000112,2023-12-01,2026-11-30,125,114,highway_parking,4,4
+2026-12,council,Folkestone and Hythe,E07000112,2023-12-01,2026-11-30,125,114,permitted_development,4,4
+2026-12,council,Folkestone and Hythe,E07000112,2023-12-01,2026-11-30,125,114,flood_drainage,3,3
+2026-12,council,Folkestone and Hythe,E07000112,2023-12-01,2026-11-30,125,114,trees_landscape_ecology,3,3
+2026-12,council,Folkestone and Hythe,E07000112,2023-12-01,2026-11-30,125,114,green_belt_open_countryside,1,1
+2026-12,council,Gravesham,E07000109,2023-12-01,2026-11-30,268,265,design_character,196,74
+2026-12,council,Gravesham,E07000109,2023-12-01,2026-11-30,268,265,residential_amenity,76,29
+2026-12,council,Gravesham,E07000109,2023-12-01,2026-11-30,268,265,living_conditions_future_occupiers,67,25
+2026-12,council,Gravesham,E07000109,2023-12-01,2026-11-30,268,265,highway_parking,29,11
+2026-12,council,Gravesham,E07000109,2023-12-01,2026-11-30,268,265,green_belt_open_countryside,27,10
+2026-12,council,Gravesham,E07000109,2023-12-01,2026-11-30,268,265,permitted_development,26,10
+2026-12,council,Gravesham,E07000109,2023-12-01,2026-11-30,268,265,trees_landscape_ecology,17,6
+2026-12,council,Gravesham,E07000109,2023-12-01,2026-11-30,268,265,heritage,11,4
+2026-12,council,Gravesham,E07000109,2023-12-01,2026-11-30,268,265,insufficient_information,11,4
+2026-12,council,Gravesham,E07000109,2023-12-01,2026-11-30,268,265,neighbouring_land_use_conflict,2,1
+2026-12,council,Gravesham,E07000109,2023-12-01,2026-11-30,268,265,principle_of_development,2,1
+2026-12,council,Guildford,E07000209,2023-12-01,2026-11-30,347,339,design_character,152,45
+2026-12,council,Guildford,E07000209,2023-12-01,2026-11-30,347,339,green_belt_open_countryside,127,37
+2026-12,council,Guildford,E07000209,2023-12-01,2026-11-30,347,339,residential_amenity,91,27
+2026-12,council,Guildford,E07000209,2023-12-01,2026-11-30,347,339,heritage,37,11
+2026-12,council,Guildford,E07000209,2023-12-01,2026-11-30,347,339,permitted_development,27,8
+2026-12,council,Guildford,E07000209,2023-12-01,2026-11-30,347,339,insufficient_information,22,6
+2026-12,council,Guildford,E07000209,2023-12-01,2026-11-30,347,339,trees_landscape_ecology,21,6
+2026-12,council,Guildford,E07000209,2023-12-01,2026-11-30,347,339,living_conditions_future_occupiers,11,3
+2026-12,council,Guildford,E07000209,2023-12-01,2026-11-30,347,339,highway_parking,4,1
+2026-12,council,Guildford,E07000209,2023-12-01,2026-11-30,347,339,flood_drainage,2,1
+2026-12,council,Guildford,E07000209,2023-12-01,2026-11-30,347,339,principle_of_development,2,1
+2026-12,council,Harborough,E07000131,2023-12-01,2026-11-30,76,65,design_character,41,63
+2026-12,council,Harborough,E07000131,2023-12-01,2026-11-30,76,65,residential_amenity,23,35
+2026-12,council,Harborough,E07000131,2023-12-01,2026-11-30,76,65,heritage,15,23
+2026-12,council,Harborough,E07000131,2023-12-01,2026-11-30,76,65,insufficient_information,7,11
+2026-12,council,Harborough,E07000131,2023-12-01,2026-11-30,76,65,green_belt_open_countryside,3,5
+2026-12,council,Harborough,E07000131,2023-12-01,2026-11-30,76,65,principle_of_development,2,3
+2026-12,council,Harborough,E07000131,2023-12-01,2026-11-30,76,65,highway_parking,1,2
+2026-12,council,Harborough,E07000131,2023-12-01,2026-11-30,76,65,trees_landscape_ecology,1,2
+2026-12,council,Haringey,E09000014,2023-12-01,2026-11-30,230,221,design_character,152,69
+2026-12,council,Haringey,E09000014,2023-12-01,2026-11-30,230,221,residential_amenity,91,41
+2026-12,council,Haringey,E09000014,2023-12-01,2026-11-30,230,221,living_conditions_future_occupiers,33,15
+2026-12,council,Haringey,E09000014,2023-12-01,2026-11-30,230,221,heritage,24,11
+2026-12,council,Haringey,E09000014,2023-12-01,2026-11-30,230,221,insufficient_information,11,5
+2026-12,council,Haringey,E09000014,2023-12-01,2026-11-30,230,221,principle_of_development,10,5
+2026-12,council,Haringey,E09000014,2023-12-01,2026-11-30,230,221,highway_parking,8,4
+2026-12,council,Haringey,E09000014,2023-12-01,2026-11-30,230,221,trees_landscape_ecology,5,2
+2026-12,council,Haringey,E09000014,2023-12-01,2026-11-30,230,221,permitted_development,2,1
+2026-12,council,Hertsmere,E07000098,2023-12-01,2026-11-30,198,190,residential_amenity,91,48
+2026-12,council,Hertsmere,E07000098,2023-12-01,2026-11-30,198,190,design_character,84,44
+2026-12,council,Hertsmere,E07000098,2023-12-01,2026-11-30,198,190,permitted_development,32,17
+2026-12,council,Hertsmere,E07000098,2023-12-01,2026-11-30,198,190,highway_parking,15,8
+2026-12,council,Hertsmere,E07000098,2023-12-01,2026-11-30,198,190,insufficient_information,15,8
+2026-12,council,Hertsmere,E07000098,2023-12-01,2026-11-30,198,190,living_conditions_future_occupiers,10,5
+2026-12,council,Hertsmere,E07000098,2023-12-01,2026-11-30,198,190,green_belt_open_countryside,9,5
+2026-12,council,Hertsmere,E07000098,2023-12-01,2026-11-30,198,190,heritage,9,5
+2026-12,council,Hertsmere,E07000098,2023-12-01,2026-11-30,198,190,trees_landscape_ecology,4,2
+2026-12,council,Hertsmere,E07000098,2023-12-01,2026-11-30,198,190,flood_drainage,1,1
+2026-12,council,Hertsmere,E07000098,2023-12-01,2026-11-30,198,190,principle_of_development,1,1
+2026-12,council,Huntingdonshire,E07000011,2023-12-01,2026-11-30,66,58,design_character,29,50
+2026-12,council,Huntingdonshire,E07000011,2023-12-01,2026-11-30,66,58,heritage,14,24
+2026-12,council,Huntingdonshire,E07000011,2023-12-01,2026-11-30,66,58,insufficient_information,14,24
+2026-12,council,Huntingdonshire,E07000011,2023-12-01,2026-11-30,66,58,residential_amenity,13,22
+2026-12,council,Huntingdonshire,E07000011,2023-12-01,2026-11-30,66,58,trees_landscape_ecology,7,12
+2026-12,council,Huntingdonshire,E07000011,2023-12-01,2026-11-30,66,58,highway_parking,6,10
+2026-12,council,Huntingdonshire,E07000011,2023-12-01,2026-11-30,66,58,living_conditions_future_occupiers,6,10
+2026-12,council,Huntingdonshire,E07000011,2023-12-01,2026-11-30,66,58,flood_drainage,3,5
+2026-12,council,Huntingdonshire,E07000011,2023-12-01,2026-11-30,66,58,green_belt_open_countryside,3,5
+2026-12,council,Huntingdonshire,E07000011,2023-12-01,2026-11-30,66,58,permitted_development,2,3
+2026-12,council,Huntingdonshire,E07000011,2023-12-01,2026-11-30,66,58,other,1,2
+2026-12,council,Isle of Wight,E06000046,2023-12-01,2026-11-30,63,63,design_character,42,67
+2026-12,council,Isle of Wight,E06000046,2023-12-01,2026-11-30,63,63,insufficient_information,14,22
+2026-12,council,Isle of Wight,E06000046,2023-12-01,2026-11-30,63,63,residential_amenity,13,21
+2026-12,council,Isle of Wight,E06000046,2023-12-01,2026-11-30,63,63,heritage,10,16
+2026-12,council,Isle of Wight,E06000046,2023-12-01,2026-11-30,63,63,trees_landscape_ecology,5,8
+2026-12,council,Isle of Wight,E06000046,2023-12-01,2026-11-30,63,63,highway_parking,4,6
+2026-12,council,Isle of Wight,E06000046,2023-12-01,2026-11-30,63,63,living_conditions_future_occupiers,3,5
+2026-12,council,Isle of Wight,E06000046,2023-12-01,2026-11-30,63,63,permitted_development,2,3
+2026-12,council,Isle of Wight,E06000046,2023-12-01,2026-11-30,63,63,flood_drainage,1,2
+2026-12,council,Isle of Wight,E06000046,2023-12-01,2026-11-30,63,63,other,1,2
+2026-12,council,Kingston upon Thames,E09000021,2023-12-01,2026-11-30,496,494,design_character,264,53
+2026-12,council,Kingston upon Thames,E09000021,2023-12-01,2026-11-30,496,494,residential_amenity,162,33
+2026-12,council,Kingston upon Thames,E09000021,2023-12-01,2026-11-30,496,494,insufficient_information,90,18
+2026-12,council,Kingston upon Thames,E09000021,2023-12-01,2026-11-30,496,494,living_conditions_future_occupiers,75,15
+2026-12,council,Kingston upon Thames,E09000021,2023-12-01,2026-11-30,496,494,highway_parking,59,12
+2026-12,council,Kingston upon Thames,E09000021,2023-12-01,2026-11-30,496,494,heritage,36,7
+2026-12,council,Kingston upon Thames,E09000021,2023-12-01,2026-11-30,496,494,principle_of_development,27,5
+2026-12,council,Kingston upon Thames,E09000021,2023-12-01,2026-11-30,496,494,permitted_development,21,4
+2026-12,council,Kingston upon Thames,E09000021,2023-12-01,2026-11-30,496,494,trees_landscape_ecology,18,4
+2026-12,council,Kingston upon Thames,E09000021,2023-12-01,2026-11-30,496,494,flood_drainage,9,2
+2026-12,council,Kingston upon Thames,E09000021,2023-12-01,2026-11-30,496,494,green_belt_open_countryside,4,1
+2026-12,council,Kingston upon Thames,E09000021,2023-12-01,2026-11-30,496,494,neighbouring_land_use_conflict,3,1
+2026-12,council,Kingston upon Thames,E09000021,2023-12-01,2026-11-30,496,494,other,3,1
+2026-12,council,Lambeth,E09000022,2023-12-01,2026-11-30,445,420,design_character,262,62
+2026-12,council,Lambeth,E09000022,2023-12-01,2026-11-30,445,420,residential_amenity,109,26
+2026-12,council,Lambeth,E09000022,2023-12-01,2026-11-30,445,420,insufficient_information,99,24
+2026-12,council,Lambeth,E09000022,2023-12-01,2026-11-30,445,420,highway_parking,64,15
+2026-12,council,Lambeth,E09000022,2023-12-01,2026-11-30,445,420,living_conditions_future_occupiers,60,14
+2026-12,council,Lambeth,E09000022,2023-12-01,2026-11-30,445,420,heritage,53,13
+2026-12,council,Lambeth,E09000022,2023-12-01,2026-11-30,445,420,permitted_development,21,5
+2026-12,council,Lambeth,E09000022,2023-12-01,2026-11-30,445,420,principle_of_development,13,3
+2026-12,council,Lambeth,E09000022,2023-12-01,2026-11-30,445,420,trees_landscape_ecology,13,3
+2026-12,council,Lambeth,E09000022,2023-12-01,2026-11-30,445,420,flood_drainage,3,1
+2026-12,council,Lambeth,E09000022,2023-12-01,2026-11-30,445,420,other,2,0
+2026-12,council,Lancaster,E07000121,2023-12-01,2026-11-30,83,74,design_character,40,54
+2026-12,council,Lancaster,E07000121,2023-12-01,2026-11-30,83,74,residential_amenity,29,39
+2026-12,council,Lancaster,E07000121,2023-12-01,2026-11-30,83,74,heritage,11,15
+2026-12,council,Lancaster,E07000121,2023-12-01,2026-11-30,83,74,insufficient_information,9,12
+2026-12,council,Lancaster,E07000121,2023-12-01,2026-11-30,83,74,permitted_development,4,5
+2026-12,council,Lancaster,E07000121,2023-12-01,2026-11-30,83,74,trees_landscape_ecology,4,5
+2026-12,council,Lancaster,E07000121,2023-12-01,2026-11-30,83,74,living_conditions_future_occupiers,3,4
+2026-12,council,Lancaster,E07000121,2023-12-01,2026-11-30,83,74,flood_drainage,2,3
+2026-12,council,Lancaster,E07000121,2023-12-01,2026-11-30,83,74,highway_parking,2,3
+2026-12,council,Lancaster,E07000121,2023-12-01,2026-11-30,83,74,principle_of_development,2,3
+2026-12,council,Lancaster,E07000121,2023-12-01,2026-11-30,83,74,green_belt_open_countryside,1,1
+2026-12,council,Leeds,E08000035,2023-12-01,2026-11-30,909,900,design_character,650,72
+2026-12,council,Leeds,E08000035,2023-12-01,2026-11-30,909,900,residential_amenity,307,34
+2026-12,council,Leeds,E08000035,2023-12-01,2026-11-30,909,900,highway_parking,67,7
+2026-12,council,Leeds,E08000035,2023-12-01,2026-11-30,909,900,trees_landscape_ecology,58,6
+2026-12,council,Leeds,E08000035,2023-12-01,2026-11-30,909,900,green_belt_open_countryside,49,5
+2026-12,council,Leeds,E08000035,2023-12-01,2026-11-30,909,900,heritage,47,5
+2026-12,council,Leeds,E08000035,2023-12-01,2026-11-30,909,900,living_conditions_future_occupiers,46,5
+2026-12,council,Leeds,E08000035,2023-12-01,2026-11-30,909,900,insufficient_information,42,5
+2026-12,council,Leeds,E08000035,2023-12-01,2026-11-30,909,900,permitted_development,18,2
+2026-12,council,Leeds,E08000035,2023-12-01,2026-11-30,909,900,flood_drainage,6,1
+2026-12,council,Leeds,E08000035,2023-12-01,2026-11-30,909,900,principle_of_development,5,1
+2026-12,council,Lichfield,E07000194,2023-12-01,2026-11-30,120,108,design_character,58,54
+2026-12,council,Lichfield,E07000194,2023-12-01,2026-11-30,120,108,insufficient_information,25,23
+2026-12,council,Lichfield,E07000194,2023-12-01,2026-11-30,120,108,heritage,19,18
+2026-12,council,Lichfield,E07000194,2023-12-01,2026-11-30,120,108,residential_amenity,19,18
+2026-12,council,Lichfield,E07000194,2023-12-01,2026-11-30,120,108,green_belt_open_countryside,14,13
+2026-12,council,Lichfield,E07000194,2023-12-01,2026-11-30,120,108,trees_landscape_ecology,12,11
+2026-12,council,Lichfield,E07000194,2023-12-01,2026-11-30,120,108,highway_parking,7,6
+2026-12,council,Lichfield,E07000194,2023-12-01,2026-11-30,120,108,permitted_development,4,4
+2026-12,council,Lichfield,E07000194,2023-12-01,2026-11-30,120,108,living_conditions_future_occupiers,3,3
+2026-12,council,Lichfield,E07000194,2023-12-01,2026-11-30,120,108,flood_drainage,2,2
+2026-12,council,Lichfield,E07000194,2023-12-01,2026-11-30,120,108,neighbouring_land_use_conflict,1,1
+2026-12,council,Lichfield,E07000194,2023-12-01,2026-11-30,120,108,principle_of_development,1,1
+2026-12,council,Luton,E06000032,2023-12-01,2026-11-30,269,264,design_character,223,84
+2026-12,council,Luton,E06000032,2023-12-01,2026-11-30,269,264,residential_amenity,114,43
+2026-12,council,Luton,E06000032,2023-12-01,2026-11-30,269,264,living_conditions_future_occupiers,47,18
+2026-12,council,Luton,E06000032,2023-12-01,2026-11-30,269,264,insufficient_information,41,16
+2026-12,council,Luton,E06000032,2023-12-01,2026-11-30,269,264,highway_parking,25,9
+2026-12,council,Luton,E06000032,2023-12-01,2026-11-30,269,264,principle_of_development,15,6
+2026-12,council,Luton,E06000032,2023-12-01,2026-11-30,269,264,permitted_development,7,3
+2026-12,council,Luton,E06000032,2023-12-01,2026-11-30,269,264,heritage,5,2
+2026-12,council,Luton,E06000032,2023-12-01,2026-11-30,269,264,trees_landscape_ecology,2,1
+2026-12,council,Manchester,E08000003,2023-12-01,2026-11-30,199,194,design_character,137,71
+2026-12,council,Manchester,E08000003,2023-12-01,2026-11-30,199,194,residential_amenity,101,52
+2026-12,council,Manchester,E08000003,2023-12-01,2026-11-30,199,194,living_conditions_future_occupiers,25,13
+2026-12,council,Manchester,E08000003,2023-12-01,2026-11-30,199,194,insufficient_information,19,10
+2026-12,council,Manchester,E08000003,2023-12-01,2026-11-30,199,194,highway_parking,15,8
+2026-12,council,Manchester,E08000003,2023-12-01,2026-11-30,199,194,principle_of_development,8,4
+2026-12,council,Manchester,E08000003,2023-12-01,2026-11-30,199,194,heritage,4,2
+2026-12,council,Manchester,E08000003,2023-12-01,2026-11-30,199,194,flood_drainage,1,1
+2026-12,council,Medway,E06000035,2023-12-01,2026-11-30,126,122,design_character,74,61
+2026-12,council,Medway,E06000035,2023-12-01,2026-11-30,126,122,residential_amenity,37,30
+2026-12,council,Medway,E06000035,2023-12-01,2026-11-30,126,122,permitted_development,19,16
+2026-12,council,Medway,E06000035,2023-12-01,2026-11-30,126,122,living_conditions_future_occupiers,17,14
+2026-12,council,Medway,E06000035,2023-12-01,2026-11-30,126,122,insufficient_information,12,10
+2026-12,council,Medway,E06000035,2023-12-01,2026-11-30,126,122,highway_parking,10,8
+2026-12,council,Medway,E06000035,2023-12-01,2026-11-30,126,122,trees_landscape_ecology,8,7
+2026-12,council,Medway,E06000035,2023-12-01,2026-11-30,126,122,green_belt_open_countryside,3,2
+2026-12,council,Medway,E06000035,2023-12-01,2026-11-30,126,122,principle_of_development,2,2
+2026-12,council,Medway,E06000035,2023-12-01,2026-11-30,126,122,flood_drainage,1,1
+2026-12,council,Medway,E06000035,2023-12-01,2026-11-30,126,122,heritage,1,1
+2026-12,council,Medway,E06000035,2023-12-01,2026-11-30,126,122,other,1,1
+2026-12,council,Mid Sussex,E07000228,2023-12-01,2026-11-30,112,111,design_character,56,50
+2026-12,council,Mid Sussex,E07000228,2023-12-01,2026-11-30,112,111,heritage,40,36
+2026-12,council,Mid Sussex,E07000228,2023-12-01,2026-11-30,112,111,residential_amenity,15,14
+2026-12,council,Mid Sussex,E07000228,2023-12-01,2026-11-30,112,111,flood_drainage,7,6
+2026-12,council,Mid Sussex,E07000228,2023-12-01,2026-11-30,112,111,insufficient_information,6,5
+2026-12,council,Mid Sussex,E07000228,2023-12-01,2026-11-30,112,111,highway_parking,5,5
+2026-12,council,Mid Sussex,E07000228,2023-12-01,2026-11-30,112,111,trees_landscape_ecology,5,5
+2026-12,council,Mid Sussex,E07000228,2023-12-01,2026-11-30,112,111,living_conditions_future_occupiers,4,4
+2026-12,council,Mid Sussex,E07000228,2023-12-01,2026-11-30,112,111,permitted_development,2,2
+2026-12,council,Mid Sussex,E07000228,2023-12-01,2026-11-30,112,111,green_belt_open_countryside,1,1
+2026-12,council,Mid Sussex,E07000228,2023-12-01,2026-11-30,112,111,principle_of_development,1,1
+2026-12,council,Milton Keynes,E06000042,2023-12-01,2026-11-30,204,200,design_character,104,52
+2026-12,council,Milton Keynes,E06000042,2023-12-01,2026-11-30,204,200,residential_amenity,65,33
+2026-12,council,Milton Keynes,E06000042,2023-12-01,2026-11-30,204,200,highway_parking,28,14
+2026-12,council,Milton Keynes,E06000042,2023-12-01,2026-11-30,204,200,living_conditions_future_occupiers,19,10
+2026-12,council,Milton Keynes,E06000042,2023-12-01,2026-11-30,204,200,insufficient_information,15,8
+2026-12,council,Milton Keynes,E06000042,2023-12-01,2026-11-30,204,200,heritage,13,7
+2026-12,council,Milton Keynes,E06000042,2023-12-01,2026-11-30,204,200,permitted_development,10,5
+2026-12,council,Milton Keynes,E06000042,2023-12-01,2026-11-30,204,200,trees_landscape_ecology,8,4
+2026-12,council,Milton Keynes,E06000042,2023-12-01,2026-11-30,204,200,green_belt_open_countryside,4,2
+2026-12,council,Milton Keynes,E06000042,2023-12-01,2026-11-30,204,200,principle_of_development,2,1
+2026-12,council,Milton Keynes,E06000042,2023-12-01,2026-11-30,204,200,flood_drainage,1,1
+2026-12,council,Newark and Sherwood,E07000175,2023-12-01,2026-11-30,69,64,design_character,33,52
+2026-12,council,Newark and Sherwood,E07000175,2023-12-01,2026-11-30,69,64,trees_landscape_ecology,15,23
+2026-12,council,Newark and Sherwood,E07000175,2023-12-01,2026-11-30,69,64,heritage,11,17
+2026-12,council,Newark and Sherwood,E07000175,2023-12-01,2026-11-30,69,64,insufficient_information,11,17
+2026-12,council,Newark and Sherwood,E07000175,2023-12-01,2026-11-30,69,64,green_belt_open_countryside,9,14
+2026-12,council,Newark and Sherwood,E07000175,2023-12-01,2026-11-30,69,64,residential_amenity,7,11
+2026-12,council,Newark and Sherwood,E07000175,2023-12-01,2026-11-30,69,64,flood_drainage,4,6
+2026-12,council,Newark and Sherwood,E07000175,2023-12-01,2026-11-30,69,64,permitted_development,2,3
+2026-12,council,Newark and Sherwood,E07000175,2023-12-01,2026-11-30,69,64,living_conditions_future_occupiers,1,2
+2026-12,council,Newark and Sherwood,E07000175,2023-12-01,2026-11-30,69,64,principle_of_development,1,2
+2026-12,council,Newham,E09000025,2023-12-01,2026-11-30,390,374,design_character,274,73
+2026-12,council,Newham,E09000025,2023-12-01,2026-11-30,390,374,residential_amenity,125,33
+2026-12,council,Newham,E09000025,2023-12-01,2026-11-30,390,374,living_conditions_future_occupiers,86,23
+2026-12,council,Newham,E09000025,2023-12-01,2026-11-30,390,374,principle_of_development,52,14
+2026-12,council,Newham,E09000025,2023-12-01,2026-11-30,390,374,insufficient_information,41,11
+2026-12,council,Newham,E09000025,2023-12-01,2026-11-30,390,374,permitted_development,38,10
+2026-12,council,Newham,E09000025,2023-12-01,2026-11-30,390,374,highway_parking,25,7
+2026-12,council,Newham,E09000025,2023-12-01,2026-11-30,390,374,trees_landscape_ecology,9,2
+2026-12,council,Newham,E09000025,2023-12-01,2026-11-30,390,374,flood_drainage,4,1
+2026-12,council,Newham,E09000025,2023-12-01,2026-11-30,390,374,heritage,4,1
+2026-12,council,Newham,E09000025,2023-12-01,2026-11-30,390,374,other,3,1
+2026-12,council,Newham,E09000025,2023-12-01,2026-11-30,390,374,neighbouring_land_use_conflict,2,1
+2026-12,council,North Hertfordshire,E07000099,2023-12-01,2026-11-30,135,132,design_character,91,69
+2026-12,council,North Hertfordshire,E07000099,2023-12-01,2026-11-30,135,132,residential_amenity,47,36
+2026-12,council,North Hertfordshire,E07000099,2023-12-01,2026-11-30,135,132,green_belt_open_countryside,18,14
+2026-12,council,North Hertfordshire,E07000099,2023-12-01,2026-11-30,135,132,heritage,16,12
+2026-12,council,North Hertfordshire,E07000099,2023-12-01,2026-11-30,135,132,highway_parking,6,5
+2026-12,council,North Hertfordshire,E07000099,2023-12-01,2026-11-30,135,132,living_conditions_future_occupiers,5,4
+2026-12,council,North Hertfordshire,E07000099,2023-12-01,2026-11-30,135,132,insufficient_information,2,2
+2026-12,council,North Hertfordshire,E07000099,2023-12-01,2026-11-30,135,132,principle_of_development,2,2
+2026-12,council,North Hertfordshire,E07000099,2023-12-01,2026-11-30,135,132,permitted_development,1,1
+2026-12,council,North Hertfordshire,E07000099,2023-12-01,2026-11-30,135,132,trees_landscape_ecology,1,1
+2026-12,council,North Norfolk,E07000147,2023-12-01,2026-11-30,54,51,design_character,22,43
+2026-12,council,North Norfolk,E07000147,2023-12-01,2026-11-30,54,51,heritage,12,24
+2026-12,council,North Norfolk,E07000147,2023-12-01,2026-11-30,54,51,insufficient_information,11,22
+2026-12,council,North Norfolk,E07000147,2023-12-01,2026-11-30,54,51,trees_landscape_ecology,11,22
+2026-12,council,North Norfolk,E07000147,2023-12-01,2026-11-30,54,51,residential_amenity,7,14
+2026-12,council,North Norfolk,E07000147,2023-12-01,2026-11-30,54,51,green_belt_open_countryside,5,10
+2026-12,council,North Norfolk,E07000147,2023-12-01,2026-11-30,54,51,permitted_development,4,8
+2026-12,council,North Norfolk,E07000147,2023-12-01,2026-11-30,54,51,highway_parking,3,6
+2026-12,council,North Norfolk,E07000147,2023-12-01,2026-11-30,54,51,flood_drainage,1,2
+2026-12,council,North Norfolk,E07000147,2023-12-01,2026-11-30,54,51,principle_of_development,1,2
+2026-12,council,North Somerset,E06000024,2023-12-01,2026-11-30,152,152,design_character,75,49
+2026-12,council,North Somerset,E06000024,2023-12-01,2026-11-30,152,152,residential_amenity,34,22
+2026-12,council,North Somerset,E06000024,2023-12-01,2026-11-30,152,152,green_belt_open_countryside,30,20
+2026-12,council,North Somerset,E06000024,2023-12-01,2026-11-30,152,152,trees_landscape_ecology,19,13
+2026-12,council,North Somerset,E06000024,2023-12-01,2026-11-30,152,152,flood_drainage,18,12
+2026-12,council,North Somerset,E06000024,2023-12-01,2026-11-30,152,152,permitted_development,18,12
+2026-12,council,North Somerset,E06000024,2023-12-01,2026-11-30,152,152,insufficient_information,17,11
+2026-12,council,North Somerset,E06000024,2023-12-01,2026-11-30,152,152,heritage,15,10
+2026-12,council,North Somerset,E06000024,2023-12-01,2026-11-30,152,152,living_conditions_future_occupiers,10,7
+2026-12,council,North Somerset,E06000024,2023-12-01,2026-11-30,152,152,highway_parking,7,5
+2026-12,council,North Somerset,E06000024,2023-12-01,2026-11-30,152,152,principle_of_development,5,3
+2026-12,council,North Somerset,E06000024,2023-12-01,2026-11-30,152,152,other,1,1
+2026-12,council,North Yorkshire,E06000065,2023-12-01,2026-11-30,308,294,design_character,157,53
+2026-12,council,North Yorkshire,E06000065,2023-12-01,2026-11-30,308,294,residential_amenity,80,27
+2026-12,council,North Yorkshire,E06000065,2023-12-01,2026-11-30,308,294,heritage,59,20
+2026-12,council,North Yorkshire,E06000065,2023-12-01,2026-11-30,308,294,green_belt_open_countryside,42,14
+2026-12,council,North Yorkshire,E06000065,2023-12-01,2026-11-30,308,294,permitted_development,26,9
+2026-12,council,North Yorkshire,E06000065,2023-12-01,2026-11-30,308,294,highway_parking,19,6
+2026-12,council,North Yorkshire,E06000065,2023-12-01,2026-11-30,308,294,insufficient_information,18,6
+2026-12,council,North Yorkshire,E06000065,2023-12-01,2026-11-30,308,294,living_conditions_future_occupiers,12,4
+2026-12,council,North Yorkshire,E06000065,2023-12-01,2026-11-30,308,294,principle_of_development,7,2
+2026-12,council,North Yorkshire,E06000065,2023-12-01,2026-11-30,308,294,trees_landscape_ecology,7,2
+2026-12,council,North Yorkshire,E06000065,2023-12-01,2026-11-30,308,294,flood_drainage,6,2
+2026-12,council,Nottingham,E06000018,2023-12-01,2026-11-30,85,85,design_character,49,58
+2026-12,council,Nottingham,E06000018,2023-12-01,2026-11-30,85,85,residential_amenity,39,46
+2026-12,council,Nottingham,E06000018,2023-12-01,2026-11-30,85,85,principle_of_development,21,25
+2026-12,council,Nottingham,E06000018,2023-12-01,2026-11-30,85,85,living_conditions_future_occupiers,11,13
+2026-12,council,Nottingham,E06000018,2023-12-01,2026-11-30,85,85,highway_parking,10,12
+2026-12,council,Nottingham,E06000018,2023-12-01,2026-11-30,85,85,neighbouring_land_use_conflict,3,4
+2026-12,council,Nottingham,E06000018,2023-12-01,2026-11-30,85,85,heritage,3,4
+2026-12,council,Nottingham,E06000018,2023-12-01,2026-11-30,85,85,trees_landscape_ecology,1,1
+2026-12,council,Oadby and Wigston,E07000135,2024-03-01,2026-11-30,140,133,design_character,109,82
+2026-12,council,Oadby and Wigston,E07000135,2024-03-01,2026-11-30,140,133,residential_amenity,45,34
+2026-12,council,Oadby and Wigston,E07000135,2024-03-01,2026-11-30,140,133,trees_landscape_ecology,14,11
+2026-12,council,Oadby and Wigston,E07000135,2024-03-01,2026-11-30,140,133,living_conditions_future_occupiers,13,10
+2026-12,council,Oadby and Wigston,E07000135,2024-03-01,2026-11-30,140,133,permitted_development,10,8
+2026-12,council,Oadby and Wigston,E07000135,2024-03-01,2026-11-30,140,133,insufficient_information,9,7
+2026-12,council,Oadby and Wigston,E07000135,2024-03-01,2026-11-30,140,133,highway_parking,6,5
+2026-12,council,Oadby and Wigston,E07000135,2024-03-01,2026-11-30,140,133,heritage,4,3
+2026-12,council,Oldham,E08000004,2023-12-01,2026-11-30,129,125,design_character,90,72
+2026-12,council,Oldham,E08000004,2023-12-01,2026-11-30,129,125,residential_amenity,36,29
+2026-12,council,Oldham,E08000004,2023-12-01,2026-11-30,129,125,green_belt_open_countryside,11,9
+2026-12,council,Oldham,E08000004,2023-12-01,2026-11-30,129,125,heritage,8,6
+2026-12,council,Oldham,E08000004,2023-12-01,2026-11-30,129,125,highway_parking,8,6
+2026-12,council,Oldham,E08000004,2023-12-01,2026-11-30,129,125,insufficient_information,7,6
+2026-12,council,Oldham,E08000004,2023-12-01,2026-11-30,129,125,trees_landscape_ecology,5,4
+2026-12,council,Oldham,E08000004,2023-12-01,2026-11-30,129,125,living_conditions_future_occupiers,4,3
+2026-12,council,Oldham,E08000004,2023-12-01,2026-11-30,129,125,principle_of_development,3,2
+2026-12,council,Oldham,E08000004,2023-12-01,2026-11-30,129,125,permitted_development,2,2
+2026-12,council,Reading,E06000038,2023-12-01,2026-11-30,91,67,design_character,39,58
+2026-12,council,Reading,E06000038,2023-12-01,2026-11-30,91,67,residential_amenity,39,58
+2026-12,council,Reading,E06000038,2023-12-01,2026-11-30,91,67,insufficient_information,11,16
+2026-12,council,Reading,E06000038,2023-12-01,2026-11-30,91,67,permitted_development,10,15
+2026-12,council,Reading,E06000038,2023-12-01,2026-11-30,91,67,trees_landscape_ecology,10,15
+2026-12,council,Reading,E06000038,2023-12-01,2026-11-30,91,67,living_conditions_future_occupiers,8,12
+2026-12,council,Reading,E06000038,2023-12-01,2026-11-30,91,67,highway_parking,6,9
+2026-12,council,Reading,E06000038,2023-12-01,2026-11-30,91,67,principle_of_development,5,7
+2026-12,council,Reading,E06000038,2023-12-01,2026-11-30,91,67,heritage,4,6
+2026-12,council,Reading,E06000038,2023-12-01,2026-11-30,91,67,flood_drainage,1,1
+2026-12,council,Reigate and Banstead,E07000211,2023-12-01,2026-11-30,190,189,design_character,105,56
+2026-12,council,Reigate and Banstead,E07000211,2023-12-01,2026-11-30,190,189,residential_amenity,50,26
+2026-12,council,Reigate and Banstead,E07000211,2023-12-01,2026-11-30,190,189,permitted_development,29,15
+2026-12,council,Reigate and Banstead,E07000211,2023-12-01,2026-11-30,190,189,green_belt_open_countryside,22,12
+2026-12,council,Reigate and Banstead,E07000211,2023-12-01,2026-11-30,190,189,heritage,12,6
+2026-12,council,Reigate and Banstead,E07000211,2023-12-01,2026-11-30,190,189,trees_landscape_ecology,10,5
+2026-12,council,Reigate and Banstead,E07000211,2023-12-01,2026-11-30,190,189,insufficient_information,9,5
+2026-12,council,Reigate and Banstead,E07000211,2023-12-01,2026-11-30,190,189,living_conditions_future_occupiers,7,4
+2026-12,council,Reigate and Banstead,E07000211,2023-12-01,2026-11-30,190,189,highway_parking,6,3
+2026-12,council,Reigate and Banstead,E07000211,2023-12-01,2026-11-30,190,189,flood_drainage,3,2
+2026-12,council,Reigate and Banstead,E07000211,2023-12-01,2026-11-30,190,189,principle_of_development,2,1
+2026-12,council,Rochdale,E08000005,2023-12-01,2026-11-30,150,145,design_character,90,62
+2026-12,council,Rochdale,E08000005,2023-12-01,2026-11-30,150,145,residential_amenity,58,40
+2026-12,council,Rochdale,E08000005,2023-12-01,2026-11-30,150,145,living_conditions_future_occupiers,14,10
+2026-12,council,Rochdale,E08000005,2023-12-01,2026-11-30,150,145,permitted_development,11,8
+2026-12,council,Rochdale,E08000005,2023-12-01,2026-11-30,150,145,insufficient_information,8,6
+2026-12,council,Rochdale,E08000005,2023-12-01,2026-11-30,150,145,green_belt_open_countryside,7,5
+2026-12,council,Rochdale,E08000005,2023-12-01,2026-11-30,150,145,highway_parking,6,4
+2026-12,council,Rochdale,E08000005,2023-12-01,2026-11-30,150,145,principle_of_development,5,3
+2026-12,council,Rochdale,E08000005,2023-12-01,2026-11-30,150,145,heritage,4,3
+2026-12,council,Rochdale,E08000005,2023-12-01,2026-11-30,150,145,trees_landscape_ecology,4,3
+2026-12,council,Rushcliffe,E07000176,2023-12-01,2026-11-30,99,96,design_character,63,66
+2026-12,council,Rushcliffe,E07000176,2023-12-01,2026-11-30,99,96,permitted_development,18,19
+2026-12,council,Rushcliffe,E07000176,2023-12-01,2026-11-30,99,96,residential_amenity,13,14
+2026-12,council,Rushcliffe,E07000176,2023-12-01,2026-11-30,99,96,heritage,11,11
+2026-12,council,Rushcliffe,E07000176,2023-12-01,2026-11-30,99,96,green_belt_open_countryside,9,9
+2026-12,council,Rushcliffe,E07000176,2023-12-01,2026-11-30,99,96,living_conditions_future_occupiers,7,7
+2026-12,council,Rushcliffe,E07000176,2023-12-01,2026-11-30,99,96,insufficient_information,6,6
+2026-12,council,Rushcliffe,E07000176,2023-12-01,2026-11-30,99,96,highway_parking,5,5
+2026-12,council,Rushcliffe,E07000176,2023-12-01,2026-11-30,99,96,trees_landscape_ecology,5,5
+2026-12,council,Rushcliffe,E07000176,2023-12-01,2026-11-30,99,96,flood_drainage,2,2
+2026-12,council,Rutland,E06000017,2024-12-01,2026-11-30,36,34,design_character,19,56
+2026-12,council,Rutland,E06000017,2024-12-01,2026-11-30,36,34,residential_amenity,9,26
+2026-12,council,Rutland,E06000017,2024-12-01,2026-11-30,36,34,heritage,6,18
+2026-12,council,Rutland,E06000017,2024-12-01,2026-11-30,36,34,highway_parking,5,15
+2026-12,council,Rutland,E06000017,2024-12-01,2026-11-30,36,34,insufficient_information,4,12
+2026-12,council,Rutland,E06000017,2024-12-01,2026-11-30,36,34,permitted_development,4,12
+2026-12,council,Rutland,E06000017,2024-12-01,2026-11-30,36,34,trees_landscape_ecology,4,12
+2026-12,council,Rutland,E06000017,2024-12-01,2026-11-30,36,34,green_belt_open_countryside,1,3
+2026-12,council,Rutland,E06000017,2024-12-01,2026-11-30,36,34,principle_of_development,1,3
+2026-12,council,Salford,E08000006,2023-12-01,2026-11-30,123,123,design_character,68,55
+2026-12,council,Salford,E08000006,2023-12-01,2026-11-30,123,123,residential_amenity,52,42
+2026-12,council,Salford,E08000006,2023-12-01,2026-11-30,123,123,living_conditions_future_occupiers,15,12
+2026-12,council,Salford,E08000006,2023-12-01,2026-11-30,123,123,insufficient_information,13,11
+2026-12,council,Salford,E08000006,2023-12-01,2026-11-30,123,123,heritage,8,7
+2026-12,council,Salford,E08000006,2023-12-01,2026-11-30,123,123,permitted_development,8,7
+2026-12,council,Salford,E08000006,2023-12-01,2026-11-30,123,123,highway_parking,6,5
+2026-12,council,Salford,E08000006,2023-12-01,2026-11-30,123,123,trees_landscape_ecology,5,4
+2026-12,council,Salford,E08000006,2023-12-01,2026-11-30,123,123,flood_drainage,3,2
+2026-12,council,Salford,E08000006,2023-12-01,2026-11-30,123,123,green_belt_open_countryside,2,2
+2026-12,council,Salford,E08000006,2023-12-01,2026-11-30,123,123,neighbouring_land_use_conflict,1,1
+2026-12,council,Sevenoaks,E07000111,2023-12-01,2026-11-30,184,176,green_belt_open_countryside,77,44
+2026-12,council,Sevenoaks,E07000111,2023-12-01,2026-11-30,184,176,design_character,63,36
+2026-12,council,Sevenoaks,E07000111,2023-12-01,2026-11-30,184,176,residential_amenity,24,14
+2026-12,council,Sevenoaks,E07000111,2023-12-01,2026-11-30,184,176,heritage,23,13
+2026-12,council,Sevenoaks,E07000111,2023-12-01,2026-11-30,184,176,trees_landscape_ecology,18,10
+2026-12,council,Sevenoaks,E07000111,2023-12-01,2026-11-30,184,176,highway_parking,10,6
+2026-12,council,Sevenoaks,E07000111,2023-12-01,2026-11-30,184,176,insufficient_information,10,6
+2026-12,council,Sevenoaks,E07000111,2023-12-01,2026-11-30,184,176,permitted_development,8,5
+2026-12,council,Sevenoaks,E07000111,2023-12-01,2026-11-30,184,176,living_conditions_future_occupiers,5,3
+2026-12,council,Sevenoaks,E07000111,2023-12-01,2026-11-30,184,176,flood_drainage,1,1
+2026-12,council,Sevenoaks,E07000111,2023-12-01,2026-11-30,184,176,principle_of_development,1,1
+2026-12,council,Sheffield,E08000039,2023-12-01,2026-11-30,298,290,design_character,172,59
+2026-12,council,Sheffield,E08000039,2023-12-01,2026-11-30,298,290,residential_amenity,115,40
+2026-12,council,Sheffield,E08000039,2023-12-01,2026-11-30,298,290,permitted_development,24,8
+2026-12,council,Sheffield,E08000039,2023-12-01,2026-11-30,298,290,insufficient_information,22,8
+2026-12,council,Sheffield,E08000039,2023-12-01,2026-11-30,298,290,heritage,15,5
+2026-12,council,Sheffield,E08000039,2023-12-01,2026-11-30,298,290,living_conditions_future_occupiers,12,4
+2026-12,council,Sheffield,E08000039,2023-12-01,2026-11-30,298,290,green_belt_open_countryside,10,3
+2026-12,council,Sheffield,E08000039,2023-12-01,2026-11-30,298,290,trees_landscape_ecology,9,3
+2026-12,council,Sheffield,E08000039,2023-12-01,2026-11-30,298,290,highway_parking,6,2
+2026-12,council,Sheffield,E08000039,2023-12-01,2026-11-30,298,290,flood_drainage,3,1
+2026-12,council,Sheffield,E08000039,2023-12-01,2026-11-30,298,290,principle_of_development,3,1
+2026-12,council,Shropshire,E06000051,2023-12-01,2026-11-30,212,203,design_character,115,57
+2026-12,council,Shropshire,E06000051,2023-12-01,2026-11-30,212,203,heritage,50,25
+2026-12,council,Shropshire,E06000051,2023-12-01,2026-11-30,212,203,insufficient_information,43,21
+2026-12,council,Shropshire,E06000051,2023-12-01,2026-11-30,212,203,residential_amenity,29,14
+2026-12,council,Shropshire,E06000051,2023-12-01,2026-11-30,212,203,green_belt_open_countryside,28,14
+2026-12,council,Shropshire,E06000051,2023-12-01,2026-11-30,212,203,trees_landscape_ecology,19,9
+2026-12,council,Shropshire,E06000051,2023-12-01,2026-11-30,212,203,highway_parking,11,5
+2026-12,council,Shropshire,E06000051,2023-12-01,2026-11-30,212,203,principle_of_development,7,3
+2026-12,council,Shropshire,E06000051,2023-12-01,2026-11-30,212,203,living_conditions_future_occupiers,6,3
+2026-12,council,Shropshire,E06000051,2023-12-01,2026-11-30,212,203,permitted_development,3,1
+2026-12,council,Solihull,E08000029,2023-12-01,2026-11-30,238,231,design_character,103,45
+2026-12,council,Solihull,E08000029,2023-12-01,2026-11-30,238,231,permitted_development,70,30
+2026-12,council,Solihull,E08000029,2023-12-01,2026-11-30,238,231,residential_amenity,55,24
+2026-12,council,Solihull,E08000029,2023-12-01,2026-11-30,238,231,green_belt_open_countryside,27,12
+2026-12,council,Solihull,E08000029,2023-12-01,2026-11-30,238,231,insufficient_information,6,3
+2026-12,council,Solihull,E08000029,2023-12-01,2026-11-30,238,231,trees_landscape_ecology,6,3
+2026-12,council,Solihull,E08000029,2023-12-01,2026-11-30,238,231,highway_parking,5,2
+2026-12,council,Solihull,E08000029,2023-12-01,2026-11-30,238,231,living_conditions_future_occupiers,2,1
+2026-12,council,Solihull,E08000029,2023-12-01,2026-11-30,238,231,heritage,1,0
+2026-12,council,Solihull,E08000029,2023-12-01,2026-11-30,238,231,principle_of_development,1,0
+2026-12,council,South Gloucestershire,E06000025,2023-12-01,2026-11-30,402,397,design_character,279,70
+2026-12,council,South Gloucestershire,E06000025,2023-12-01,2026-11-30,402,397,residential_amenity,84,21
+2026-12,council,South Gloucestershire,E06000025,2023-12-01,2026-11-30,402,397,green_belt_open_countryside,66,17
+2026-12,council,South Gloucestershire,E06000025,2023-12-01,2026-11-30,402,397,insufficient_information,55,14
+2026-12,council,South Gloucestershire,E06000025,2023-12-01,2026-11-30,402,397,highway_parking,49,12
+2026-12,council,South Gloucestershire,E06000025,2023-12-01,2026-11-30,402,397,living_conditions_future_occupiers,41,10
+2026-12,council,South Gloucestershire,E06000025,2023-12-01,2026-11-30,402,397,permitted_development,38,10
+2026-12,council,South Gloucestershire,E06000025,2023-12-01,2026-11-30,402,397,heritage,28,7
+2026-12,council,South Gloucestershire,E06000025,2023-12-01,2026-11-30,402,397,trees_landscape_ecology,13,3
+2026-12,council,South Gloucestershire,E06000025,2023-12-01,2026-11-30,402,397,flood_drainage,3,1
+2026-12,council,South Gloucestershire,E06000025,2023-12-01,2026-11-30,402,397,other,1,0
+2026-12,council,South Gloucestershire,E06000025,2023-12-01,2026-11-30,402,397,principle_of_development,1,0
+2026-12,council,Southampton,E06000045,2023-12-01,2026-11-30,61,40,design_character,28,70
+2026-12,council,Southampton,E06000045,2023-12-01,2026-11-30,61,40,residential_amenity,15,38
+2026-12,council,Southampton,E06000045,2023-12-01,2026-11-30,61,40,insufficient_information,9,23
+2026-12,council,Southampton,E06000045,2023-12-01,2026-11-30,61,40,highway_parking,8,20
+2026-12,council,Southampton,E06000045,2023-12-01,2026-11-30,61,40,living_conditions_future_occupiers,8,20
+2026-12,council,Southampton,E06000045,2023-12-01,2026-11-30,61,40,trees_landscape_ecology,8,20
+2026-12,council,Southampton,E06000045,2023-12-01,2026-11-30,61,40,flood_drainage,3,8
+2026-12,council,Southampton,E06000045,2023-12-01,2026-11-30,61,40,heritage,2,5
+2026-12,council,Southampton,E06000045,2023-12-01,2026-11-30,61,40,other,1,3
+2026-12,council,Southampton,E06000045,2023-12-01,2026-11-30,61,40,principle_of_development,1,3
+2026-12,council,Southend-on-Sea,E06000033,2023-12-01,2026-11-30,267,262,design_character,144,55
+2026-12,council,Southend-on-Sea,E06000033,2023-12-01,2026-11-30,267,262,residential_amenity,80,31
+2026-12,council,Southend-on-Sea,E06000033,2023-12-01,2026-11-30,267,262,permitted_development,45,17
+2026-12,council,Southend-on-Sea,E06000033,2023-12-01,2026-11-30,267,262,living_conditions_future_occupiers,25,10
+2026-12,council,Southend-on-Sea,E06000033,2023-12-01,2026-11-30,267,262,trees_landscape_ecology,25,10
+2026-12,council,Southend-on-Sea,E06000033,2023-12-01,2026-11-30,267,262,heritage,11,4
+2026-12,council,Southend-on-Sea,E06000033,2023-12-01,2026-11-30,267,262,insufficient_information,11,4
+2026-12,council,Southend-on-Sea,E06000033,2023-12-01,2026-11-30,267,262,highway_parking,8,3
+2026-12,council,Southend-on-Sea,E06000033,2023-12-01,2026-11-30,267,262,principle_of_development,7,3
+2026-12,council,Southend-on-Sea,E06000033,2023-12-01,2026-11-30,267,262,flood_drainage,3,1
+2026-12,council,Southend-on-Sea,E06000033,2023-12-01,2026-11-30,267,262,green_belt_open_countryside,1,0
+2026-12,council,Southwark,E09000028,2023-12-01,2026-11-30,133,132,design_character,59,45
+2026-12,council,Southwark,E09000028,2023-12-01,2026-11-30,133,132,residential_amenity,53,40
+2026-12,council,Southwark,E09000028,2023-12-01,2026-11-30,133,132,heritage,35,27
+2026-12,council,Southwark,E09000028,2023-12-01,2026-11-30,133,132,insufficient_information,26,20
+2026-12,council,Southwark,E09000028,2023-12-01,2026-11-30,133,132,living_conditions_future_occupiers,26,20
+2026-12,council,Southwark,E09000028,2023-12-01,2026-11-30,133,132,highway_parking,8,6
+2026-12,council,Southwark,E09000028,2023-12-01,2026-11-30,133,132,principle_of_development,5,4
+2026-12,council,Southwark,E09000028,2023-12-01,2026-11-30,133,132,other,3,2
+2026-12,council,Southwark,E09000028,2023-12-01,2026-11-30,133,132,trees_landscape_ecology,3,2
+2026-12,council,Southwark,E09000028,2023-12-01,2026-11-30,133,132,permitted_development,2,2
+2026-12,council,Southwark,E09000028,2023-12-01,2026-11-30,133,132,flood_drainage,1,1
+2026-12,council,Spelthorne,E07000213,2023-12-01,2026-11-30,211,201,design_character,122,61
+2026-12,council,Spelthorne,E07000213,2023-12-01,2026-11-30,211,201,residential_amenity,46,23
+2026-12,council,Spelthorne,E07000213,2023-12-01,2026-11-30,211,201,flood_drainage,15,7
+2026-12,council,Spelthorne,E07000213,2023-12-01,2026-11-30,211,201,permitted_development,14,7
+2026-12,council,Spelthorne,E07000213,2023-12-01,2026-11-30,211,201,living_conditions_future_occupiers,12,6
+2026-12,council,Spelthorne,E07000213,2023-12-01,2026-11-30,211,201,green_belt_open_countryside,8,4
+2026-12,council,Spelthorne,E07000213,2023-12-01,2026-11-30,211,201,highway_parking,5,2
+2026-12,council,Spelthorne,E07000213,2023-12-01,2026-11-30,211,201,insufficient_information,3,1
+2026-12,council,Spelthorne,E07000213,2023-12-01,2026-11-30,211,201,trees_landscape_ecology,2,1
+2026-12,council,Spelthorne,E07000213,2023-12-01,2026-11-30,211,201,heritage,1,0
+2026-12,council,Stockport,E08000007,2023-12-01,2026-11-30,89,84,design_character,36,43
+2026-12,council,Stockport,E08000007,2023-12-01,2026-11-30,89,84,residential_amenity,26,31
+2026-12,council,Stockport,E08000007,2023-12-01,2026-11-30,89,84,heritage,22,26
+2026-12,council,Stockport,E08000007,2023-12-01,2026-11-30,89,84,highway_parking,6,7
+2026-12,council,Stockport,E08000007,2023-12-01,2026-11-30,89,84,living_conditions_future_occupiers,6,7
+2026-12,council,Stockport,E08000007,2023-12-01,2026-11-30,89,84,permitted_development,6,7
+2026-12,council,Stockport,E08000007,2023-12-01,2026-11-30,89,84,green_belt_open_countryside,3,4
+2026-12,council,Stockport,E08000007,2023-12-01,2026-11-30,89,84,insufficient_information,2,2
+2026-12,council,Surrey Heath,E07000214,2023-12-01,2026-11-30,139,134,design_character,87,65
+2026-12,council,Surrey Heath,E07000214,2023-12-01,2026-11-30,139,134,residential_amenity,31,23
+2026-12,council,Surrey Heath,E07000214,2023-12-01,2026-11-30,139,134,green_belt_open_countryside,26,19
+2026-12,council,Surrey Heath,E07000214,2023-12-01,2026-11-30,139,134,trees_landscape_ecology,25,19
+2026-12,council,Surrey Heath,E07000214,2023-12-01,2026-11-30,139,134,insufficient_information,19,14
+2026-12,council,Surrey Heath,E07000214,2023-12-01,2026-11-30,139,134,flood_drainage,3,2
+2026-12,council,Surrey Heath,E07000214,2023-12-01,2026-11-30,139,134,heritage,3,2
+2026-12,council,Surrey Heath,E07000214,2023-12-01,2026-11-30,139,134,living_conditions_future_occupiers,3,2
+2026-12,council,Surrey Heath,E07000214,2023-12-01,2026-11-30,139,134,permitted_development,3,2
+2026-12,council,Surrey Heath,E07000214,2023-12-01,2026-11-30,139,134,highway_parking,2,1
+2026-12,council,Sutton,E09000029,2023-12-01,2026-11-30,372,372,design_character,220,59
+2026-12,council,Sutton,E09000029,2023-12-01,2026-11-30,372,372,residential_amenity,115,31
+2026-12,council,Sutton,E09000029,2023-12-01,2026-11-30,372,372,permitted_development,87,23
+2026-12,council,Sutton,E09000029,2023-12-01,2026-11-30,372,372,insufficient_information,30,8
+2026-12,council,Sutton,E09000029,2023-12-01,2026-11-30,372,372,highway_parking,28,8
+2026-12,council,Sutton,E09000029,2023-12-01,2026-11-30,372,372,living_conditions_future_occupiers,23,6
+2026-12,council,Sutton,E09000029,2023-12-01,2026-11-30,372,372,principle_of_development,13,3
+2026-12,council,Sutton,E09000029,2023-12-01,2026-11-30,372,372,flood_drainage,8,2
+2026-12,council,Sutton,E09000029,2023-12-01,2026-11-30,372,372,trees_landscape_ecology,8,2
+2026-12,council,Sutton,E09000029,2023-12-01,2026-11-30,372,372,green_belt_open_countryside,7,2
+2026-12,council,Sutton,E09000029,2023-12-01,2026-11-30,372,372,heritage,6,2
+2026-12,council,Sutton,E09000029,2023-12-01,2026-11-30,372,372,other,1,0
+2026-12,council,Swindon,E06000030,2023-12-01,2026-11-30,97,97,design_character,63,65
+2026-12,council,Swindon,E06000030,2023-12-01,2026-11-30,97,97,residential_amenity,26,27
+2026-12,council,Swindon,E06000030,2023-12-01,2026-11-30,97,97,highway_parking,11,11
+2026-12,council,Swindon,E06000030,2023-12-01,2026-11-30,97,97,heritage,10,10
+2026-12,council,Swindon,E06000030,2023-12-01,2026-11-30,97,97,permitted_development,9,9
+2026-12,council,Swindon,E06000030,2023-12-01,2026-11-30,97,97,living_conditions_future_occupiers,4,4
+2026-12,council,Swindon,E06000030,2023-12-01,2026-11-30,97,97,insufficient_information,3,3
+2026-12,council,Swindon,E06000030,2023-12-01,2026-11-30,97,97,green_belt_open_countryside,1,1
+2026-12,council,Swindon,E06000030,2023-12-01,2026-11-30,97,97,trees_landscape_ecology,1,1
+2026-12,council,Tameside,E08000008,2023-12-01,2026-11-30,97,96,design_character,44,46
+2026-12,council,Tameside,E08000008,2023-12-01,2026-11-30,97,96,residential_amenity,33,34
+2026-12,council,Tameside,E08000008,2023-12-01,2026-11-30,97,96,insufficient_information,23,24
+2026-12,council,Tameside,E08000008,2023-12-01,2026-11-30,97,96,permitted_development,13,14
+2026-12,council,Tameside,E08000008,2023-12-01,2026-11-30,97,96,living_conditions_future_occupiers,6,6
+2026-12,council,Tameside,E08000008,2023-12-01,2026-11-30,97,96,green_belt_open_countryside,4,4
+2026-12,council,Tameside,E08000008,2023-12-01,2026-11-30,97,96,highway_parking,4,4
+2026-12,council,Tameside,E08000008,2023-12-01,2026-11-30,97,96,principle_of_development,1,1
+2026-12,council,Teignbridge,E07000045,2023-12-01,2026-11-30,106,99,design_character,58,59
+2026-12,council,Teignbridge,E07000045,2023-12-01,2026-11-30,106,99,residential_amenity,30,30
+2026-12,council,Teignbridge,E07000045,2023-12-01,2026-11-30,106,99,heritage,22,22
+2026-12,council,Teignbridge,E07000045,2023-12-01,2026-11-30,106,99,flood_drainage,10,10
+2026-12,council,Teignbridge,E07000045,2023-12-01,2026-11-30,106,99,insufficient_information,7,7
+2026-12,council,Teignbridge,E07000045,2023-12-01,2026-11-30,106,99,permitted_development,6,6
+2026-12,council,Teignbridge,E07000045,2023-12-01,2026-11-30,106,99,green_belt_open_countryside,5,5
+2026-12,council,Teignbridge,E07000045,2023-12-01,2026-11-30,106,99,trees_landscape_ecology,5,5
+2026-12,council,Teignbridge,E07000045,2023-12-01,2026-11-30,106,99,highway_parking,4,4
+2026-12,council,Teignbridge,E07000045,2023-12-01,2026-11-30,106,99,living_conditions_future_occupiers,4,4
+2026-12,council,Teignbridge,E07000045,2023-12-01,2026-11-30,106,99,principle_of_development,2,2
+2026-12,council,Tendring,E07000076,2023-12-01,2026-11-30,118,113,design_character,70,62
+2026-12,council,Tendring,E07000076,2023-12-01,2026-11-30,118,113,residential_amenity,42,37
+2026-12,council,Tendring,E07000076,2023-12-01,2026-11-30,118,113,heritage,16,14
+2026-12,council,Tendring,E07000076,2023-12-01,2026-11-30,118,113,highway_parking,9,8
+2026-12,council,Tendring,E07000076,2023-12-01,2026-11-30,118,113,insufficient_information,6,5
+2026-12,council,Tendring,E07000076,2023-12-01,2026-11-30,118,113,permitted_development,6,5
+2026-12,council,Tendring,E07000076,2023-12-01,2026-11-30,118,113,green_belt_open_countryside,4,4
+2026-12,council,Tendring,E07000076,2023-12-01,2026-11-30,118,113,principle_of_development,2,2
+2026-12,council,Tendring,E07000076,2023-12-01,2026-11-30,118,113,living_conditions_future_occupiers,1,1
+2026-12,council,Tendring,E07000076,2023-12-01,2026-11-30,118,113,trees_landscape_ecology,1,1
+2026-12,council,Test Valley,E07000093,2023-12-01,2026-11-30,59,58,design_character,26,45
+2026-12,council,Test Valley,E07000093,2023-12-01,2026-11-30,59,58,trees_landscape_ecology,17,29
+2026-12,council,Test Valley,E07000093,2023-12-01,2026-11-30,59,58,insufficient_information,13,22
+2026-12,council,Test Valley,E07000093,2023-12-01,2026-11-30,59,58,heritage,11,19
+2026-12,council,Test Valley,E07000093,2023-12-01,2026-11-30,59,58,green_belt_open_countryside,8,14
+2026-12,council,Test Valley,E07000093,2023-12-01,2026-11-30,59,58,residential_amenity,7,12
+2026-12,council,Test Valley,E07000093,2023-12-01,2026-11-30,59,58,highway_parking,6,10
+2026-12,council,Test Valley,E07000093,2023-12-01,2026-11-30,59,58,flood_drainage,3,5
+2026-12,council,Test Valley,E07000093,2023-12-01,2026-11-30,59,58,permitted_development,3,5
+2026-12,council,Test Valley,E07000093,2023-12-01,2026-11-30,59,58,principle_of_development,3,5
+2026-12,council,Test Valley,E07000093,2023-12-01,2026-11-30,59,58,living_conditions_future_occupiers,2,3
+2026-12,council,Test Valley,E07000093,2023-12-01,2026-11-30,59,58,other,1,2
+2026-12,council,Three Rivers,E07000102,2023-12-01,2026-11-30,192,184,design_character,76,41
+2026-12,council,Three Rivers,E07000102,2023-12-01,2026-11-30,192,184,heritage,42,23
+2026-12,council,Three Rivers,E07000102,2023-12-01,2026-11-30,192,184,residential_amenity,39,21
+2026-12,council,Three Rivers,E07000102,2023-12-01,2026-11-30,192,184,green_belt_open_countryside,28,15
+2026-12,council,Three Rivers,E07000102,2023-12-01,2026-11-30,192,184,permitted_development,23,13
+2026-12,council,Three Rivers,E07000102,2023-12-01,2026-11-30,192,184,highway_parking,19,10
+2026-12,council,Three Rivers,E07000102,2023-12-01,2026-11-30,192,184,insufficient_information,13,7
+2026-12,council,Three Rivers,E07000102,2023-12-01,2026-11-30,192,184,trees_landscape_ecology,9,5
+2026-12,council,Three Rivers,E07000102,2023-12-01,2026-11-30,192,184,principle_of_development,3,2
+2026-12,council,Three Rivers,E07000102,2023-12-01,2026-11-30,192,184,living_conditions_future_occupiers,1,1
+2026-12,council,Three Rivers,E07000102,2023-12-01,2026-11-30,192,184,other,1,1
+2026-12,council,Thurrock,E06000034,2023-12-01,2026-11-30,246,215,design_character,129,60
+2026-12,council,Thurrock,E06000034,2023-12-01,2026-11-30,246,215,residential_amenity,54,25
+2026-12,council,Thurrock,E06000034,2023-12-01,2026-11-30,246,215,permitted_development,29,13
+2026-12,council,Thurrock,E06000034,2023-12-01,2026-11-30,246,215,green_belt_open_countryside,25,12
+2026-12,council,Thurrock,E06000034,2023-12-01,2026-11-30,246,215,highway_parking,15,7
+2026-12,council,Thurrock,E06000034,2023-12-01,2026-11-30,246,215,insufficient_information,13,6
+2026-12,council,Thurrock,E06000034,2023-12-01,2026-11-30,246,215,heritage,7,3
+2026-12,council,Thurrock,E06000034,2023-12-01,2026-11-30,246,215,living_conditions_future_occupiers,6,3
+2026-12,council,Thurrock,E06000034,2023-12-01,2026-11-30,246,215,flood_drainage,2,1
+2026-12,council,Thurrock,E06000034,2023-12-01,2026-11-30,246,215,principle_of_development,1,0
+2026-12,council,Thurrock,E06000034,2023-12-01,2026-11-30,246,215,trees_landscape_ecology,1,0
+2026-12,council,Tonbridge and Malling,E07000115,2024-07-01,2026-11-30,65,59,design_character,32,54
+2026-12,council,Tonbridge and Malling,E07000115,2024-07-01,2026-11-30,65,59,green_belt_open_countryside,25,42
+2026-12,council,Tonbridge and Malling,E07000115,2024-07-01,2026-11-30,65,59,heritage,11,19
+2026-12,council,Tonbridge and Malling,E07000115,2024-07-01,2026-11-30,65,59,residential_amenity,9,15
+2026-12,council,Tonbridge and Malling,E07000115,2024-07-01,2026-11-30,65,59,trees_landscape_ecology,6,10
+2026-12,council,Tonbridge and Malling,E07000115,2024-07-01,2026-11-30,65,59,insufficient_information,4,7
+2026-12,council,Tonbridge and Malling,E07000115,2024-07-01,2026-11-30,65,59,highway_parking,1,2
+2026-12,council,Tonbridge and Malling,E07000115,2024-07-01,2026-11-30,65,59,other,1,2
+2026-12,council,Tower Hamlets,E09000030,2023-12-01,2026-11-30,111,99,design_character,48,48
+2026-12,council,Tower Hamlets,E09000030,2023-12-01,2026-11-30,111,99,residential_amenity,37,37
+2026-12,council,Tower Hamlets,E09000030,2023-12-01,2026-11-30,111,99,heritage,30,30
+2026-12,council,Tower Hamlets,E09000030,2023-12-01,2026-11-30,111,99,insufficient_information,14,14
+2026-12,council,Tower Hamlets,E09000030,2023-12-01,2026-11-30,111,99,living_conditions_future_occupiers,12,12
+2026-12,council,Tower Hamlets,E09000030,2023-12-01,2026-11-30,111,99,highway_parking,9,9
+2026-12,council,Tower Hamlets,E09000030,2023-12-01,2026-11-30,111,99,principle_of_development,6,6
+2026-12,council,Tower Hamlets,E09000030,2023-12-01,2026-11-30,111,99,permitted_development,3,3
+2026-12,council,Tower Hamlets,E09000030,2023-12-01,2026-11-30,111,99,trees_landscape_ecology,2,2
+2026-12,council,Tower Hamlets,E09000030,2023-12-01,2026-11-30,111,99,neighbouring_land_use_conflict,1,1
+2026-12,council,Tower Hamlets,E09000030,2023-12-01,2026-11-30,111,99,flood_drainage,1,1
+2026-12,council,Trafford,E08000009,2023-12-01,2026-11-30,414,413,design_character,301,73
+2026-12,council,Trafford,E08000009,2023-12-01,2026-11-30,414,413,residential_amenity,132,32
+2026-12,council,Trafford,E08000009,2023-12-01,2026-11-30,414,413,heritage,49,12
+2026-12,council,Trafford,E08000009,2023-12-01,2026-11-30,414,413,permitted_development,34,8
+2026-12,council,Trafford,E08000009,2023-12-01,2026-11-30,414,413,living_conditions_future_occupiers,10,2
+2026-12,council,Trafford,E08000009,2023-12-01,2026-11-30,414,413,insufficient_information,8,2
+2026-12,council,Trafford,E08000009,2023-12-01,2026-11-30,414,413,trees_landscape_ecology,5,1
+2026-12,council,Trafford,E08000009,2023-12-01,2026-11-30,414,413,highway_parking,2,0
+2026-12,council,Trafford,E08000009,2023-12-01,2026-11-30,414,413,principle_of_development,1,0
+2026-12,council,Wakefield,E08000036,2023-12-01,2026-11-30,110,107,design_character,65,61
+2026-12,council,Wakefield,E08000036,2023-12-01,2026-11-30,110,107,residential_amenity,35,33
+2026-12,council,Wakefield,E08000036,2023-12-01,2026-11-30,110,107,green_belt_open_countryside,18,17
+2026-12,council,Wakefield,E08000036,2023-12-01,2026-11-30,110,107,highway_parking,10,9
+2026-12,council,Wakefield,E08000036,2023-12-01,2026-11-30,110,107,living_conditions_future_occupiers,10,9
+2026-12,council,Wakefield,E08000036,2023-12-01,2026-11-30,110,107,heritage,8,7
+2026-12,council,Wakefield,E08000036,2023-12-01,2026-11-30,110,107,insufficient_information,8,7
+2026-12,council,Wakefield,E08000036,2023-12-01,2026-11-30,110,107,trees_landscape_ecology,4,4
+2026-12,council,Wakefield,E08000036,2023-12-01,2026-11-30,110,107,flood_drainage,3,3
+2026-12,council,Wakefield,E08000036,2023-12-01,2026-11-30,110,107,principle_of_development,1,1
+2026-12,council,Warwick,E07000222,2023-12-01,2026-11-30,74,63,design_character,25,40
+2026-12,council,Warwick,E07000222,2023-12-01,2026-11-30,74,63,green_belt_open_countryside,19,30
+2026-12,council,Warwick,E07000222,2023-12-01,2026-11-30,74,63,heritage,13,21
+2026-12,council,Warwick,E07000222,2023-12-01,2026-11-30,74,63,residential_amenity,13,21
+2026-12,council,Warwick,E07000222,2023-12-01,2026-11-30,74,63,insufficient_information,10,16
+2026-12,council,Warwick,E07000222,2023-12-01,2026-11-30,74,63,living_conditions_future_occupiers,2,3
+2026-12,council,Warwick,E07000222,2023-12-01,2026-11-30,74,63,highway_parking,1,2
+2026-12,council,Watford,E07000103,2023-12-01,2026-11-30,274,273,design_character,137,50
+2026-12,council,Watford,E07000103,2023-12-01,2026-11-30,274,273,residential_amenity,85,31
+2026-12,council,Watford,E07000103,2023-12-01,2026-11-30,274,273,permitted_development,51,19
+2026-12,council,Watford,E07000103,2023-12-01,2026-11-30,274,273,insufficient_information,27,10
+2026-12,council,Watford,E07000103,2023-12-01,2026-11-30,274,273,living_conditions_future_occupiers,14,5
+2026-12,council,Watford,E07000103,2023-12-01,2026-11-30,274,273,highway_parking,13,5
+2026-12,council,Watford,E07000103,2023-12-01,2026-11-30,274,273,heritage,10,4
+2026-12,council,Watford,E07000103,2023-12-01,2026-11-30,274,273,trees_landscape_ecology,4,1
+2026-12,council,Watford,E07000103,2023-12-01,2026-11-30,274,273,principle_of_development,2,1
+2026-12,council,West Lancashire,E07000127,2023-12-01,2026-11-30,115,113,design_character,61,54
+2026-12,council,West Lancashire,E07000127,2023-12-01,2026-11-30,115,113,green_belt_open_countryside,46,41
+2026-12,council,West Lancashire,E07000127,2023-12-01,2026-11-30,115,113,residential_amenity,16,14
+2026-12,council,West Lancashire,E07000127,2023-12-01,2026-11-30,115,113,highway_parking,14,12
+2026-12,council,West Lancashire,E07000127,2023-12-01,2026-11-30,115,113,heritage,8,7
+2026-12,council,West Lancashire,E07000127,2023-12-01,2026-11-30,115,113,living_conditions_future_occupiers,8,7
+2026-12,council,West Lancashire,E07000127,2023-12-01,2026-11-30,115,113,trees_landscape_ecology,8,7
+2026-12,council,West Lancashire,E07000127,2023-12-01,2026-11-30,115,113,insufficient_information,7,6
+2026-12,council,West Lancashire,E07000127,2023-12-01,2026-11-30,115,113,flood_drainage,4,4
+2026-12,council,West Lancashire,E07000127,2023-12-01,2026-11-30,115,113,permitted_development,4,4
+2026-12,council,West Lancashire,E07000127,2023-12-01,2026-11-30,115,113,principle_of_development,2,2
+2026-12,council,West Oxfordshire,E07000181,2023-12-01,2026-11-30,74,73,design_character,56,77
+2026-12,council,West Oxfordshire,E07000181,2023-12-01,2026-11-30,74,73,heritage,10,14
+2026-12,council,West Oxfordshire,E07000181,2023-12-01,2026-11-30,74,73,residential_amenity,9,12
+2026-12,council,West Oxfordshire,E07000181,2023-12-01,2026-11-30,74,73,insufficient_information,4,5
+2026-12,council,West Oxfordshire,E07000181,2023-12-01,2026-11-30,74,73,permitted_development,3,4
+2026-12,council,West Oxfordshire,E07000181,2023-12-01,2026-11-30,74,73,green_belt_open_countryside,1,1
+2026-12,council,West Oxfordshire,E07000181,2023-12-01,2026-11-30,74,73,living_conditions_future_occupiers,1,1
+2026-12,council,West Oxfordshire,E07000181,2023-12-01,2026-11-30,74,73,principle_of_development,1,1
+2026-12,council,West Suffolk,E07000245,2023-12-01,2026-11-30,44,35,design_character,20,57
+2026-12,council,West Suffolk,E07000245,2023-12-01,2026-11-30,44,35,heritage,7,20
+2026-12,council,West Suffolk,E07000245,2023-12-01,2026-11-30,44,35,insufficient_information,5,14
+2026-12,council,West Suffolk,E07000245,2023-12-01,2026-11-30,44,35,residential_amenity,5,14
+2026-12,council,West Suffolk,E07000245,2023-12-01,2026-11-30,44,35,trees_landscape_ecology,5,14
+2026-12,council,West Suffolk,E07000245,2023-12-01,2026-11-30,44,35,green_belt_open_countryside,4,11
+2026-12,council,West Suffolk,E07000245,2023-12-01,2026-11-30,44,35,living_conditions_future_occupiers,4,11
+2026-12,council,West Suffolk,E07000245,2023-12-01,2026-11-30,44,35,highway_parking,3,9
+2026-12,council,West Suffolk,E07000245,2023-12-01,2026-11-30,44,35,permitted_development,2,6
+2026-12,council,West Suffolk,E07000245,2023-12-01,2026-11-30,44,35,other,2,6
+2026-12,council,West Suffolk,E07000245,2023-12-01,2026-11-30,44,35,flood_drainage,1,3
+2026-12,council,West Suffolk,E07000245,2023-12-01,2026-11-30,44,35,principle_of_development,1,3
+2026-12,council,Westminster,E09000033,2023-12-01,2026-11-30,253,251,design_character,123,49
+2026-12,council,Westminster,E09000033,2023-12-01,2026-11-30,253,251,heritage,81,32
+2026-12,council,Westminster,E09000033,2023-12-01,2026-11-30,253,251,insufficient_information,65,26
+2026-12,council,Westminster,E09000033,2023-12-01,2026-11-30,253,251,residential_amenity,36,14
+2026-12,council,Westminster,E09000033,2023-12-01,2026-11-30,253,251,living_conditions_future_occupiers,15,6
+2026-12,council,Westminster,E09000033,2023-12-01,2026-11-30,253,251,trees_landscape_ecology,12,5
+2026-12,council,Westminster,E09000033,2023-12-01,2026-11-30,253,251,flood_drainage,8,3
+2026-12,council,Westminster,E09000033,2023-12-01,2026-11-30,253,251,principle_of_development,8,3
+2026-12,council,Westminster,E09000033,2023-12-01,2026-11-30,253,251,highway_parking,5,2
+2026-12,council,Westminster,E09000033,2023-12-01,2026-11-30,253,251,permitted_development,2,1
+2026-12,council,Westminster,E09000033,2023-12-01,2026-11-30,253,251,other,1,0
+2026-12,council,Wigan,E08000010,2023-12-01,2026-11-30,162,159,design_character,112,70
+2026-12,council,Wigan,E08000010,2023-12-01,2026-11-30,162,159,residential_amenity,48,30
+2026-12,council,Wigan,E08000010,2023-12-01,2026-11-30,162,159,green_belt_open_countryside,19,12
+2026-12,council,Wigan,E08000010,2023-12-01,2026-11-30,162,159,highway_parking,11,7
+2026-12,council,Wigan,E08000010,2023-12-01,2026-11-30,162,159,living_conditions_future_occupiers,11,7
+2026-12,council,Wigan,E08000010,2023-12-01,2026-11-30,162,159,permitted_development,11,7
+2026-12,council,Wigan,E08000010,2023-12-01,2026-11-30,162,159,heritage,6,4
+2026-12,council,Wigan,E08000010,2023-12-01,2026-11-30,162,159,insufficient_information,3,2
+2026-12,council,Wigan,E08000010,2023-12-01,2026-11-30,162,159,principle_of_development,1,1
+2026-12,council,Wigan,E08000010,2023-12-01,2026-11-30,162,159,trees_landscape_ecology,1,1
+2026-12,council,Woking,E07000217,2023-12-01,2026-11-30,276,272,design_character,166,61
+2026-12,council,Woking,E07000217,2023-12-01,2026-11-30,276,272,residential_amenity,96,35
+2026-12,council,Woking,E07000217,2023-12-01,2026-11-30,276,272,trees_landscape_ecology,44,16
+2026-12,council,Woking,E07000217,2023-12-01,2026-11-30,276,272,living_conditions_future_occupiers,33,12
+2026-12,council,Woking,E07000217,2023-12-01,2026-11-30,276,272,green_belt_open_countryside,31,11
+2026-12,council,Woking,E07000217,2023-12-01,2026-11-30,276,272,flood_drainage,23,8
+2026-12,council,Woking,E07000217,2023-12-01,2026-11-30,276,272,permitted_development,23,8
+2026-12,council,Woking,E07000217,2023-12-01,2026-11-30,276,272,highway_parking,17,6
+2026-12,council,Woking,E07000217,2023-12-01,2026-11-30,276,272,insufficient_information,13,5
+2026-12,council,Woking,E07000217,2023-12-01,2026-11-30,276,272,heritage,8,3
+2026-12,council,Woking,E07000217,2023-12-01,2026-11-30,276,272,principle_of_development,3,1
+2026-12,council,Woking,E07000217,2023-12-01,2026-11-30,276,272,other,1,0
+2026-12,council,Wolverhampton,E08000031,2023-12-01,2026-11-30,104,93,residential_amenity,58,62
+2026-12,council,Wolverhampton,E08000031,2023-12-01,2026-11-30,104,93,design_character,47,51
+2026-12,council,Wolverhampton,E08000031,2023-12-01,2026-11-30,104,93,highway_parking,18,19
+2026-12,council,Wolverhampton,E08000031,2023-12-01,2026-11-30,104,93,living_conditions_future_occupiers,8,9
+2026-12,council,Wolverhampton,E08000031,2023-12-01,2026-11-30,104,93,heritage,4,4
+2026-12,council,Wolverhampton,E08000031,2023-12-01,2026-11-30,104,93,insufficient_information,3,3
+2026-12,council,Wolverhampton,E08000031,2023-12-01,2026-11-30,104,93,permitted_development,3,3
+2026-12,council,Wolverhampton,E08000031,2023-12-01,2026-11-30,104,93,neighbouring_land_use_conflict,1,1
+2026-12,council,Wolverhampton,E08000031,2023-12-01,2026-11-30,104,93,trees_landscape_ecology,1,1
+2026-12,council,Wyre,E07000128,2025-01-01,2026-11-30,37,37,design_character,23,62
+2026-12,council,Wyre,E07000128,2025-01-01,2026-11-30,37,37,residential_amenity,14,38
+2026-12,council,Wyre,E07000128,2025-01-01,2026-11-30,37,37,insufficient_information,4,11
+2026-12,council,Wyre,E07000128,2025-01-01,2026-11-30,37,37,green_belt_open_countryside,3,8
+2026-12,council,Wyre,E07000128,2025-01-01,2026-11-30,37,37,permitted_development,3,8
+2026-12,council,Wyre,E07000128,2025-01-01,2026-11-30,37,37,flood_drainage,2,5
+2026-12,council,Wyre,E07000128,2025-01-01,2026-11-30,37,37,highway_parking,1,3
+2026-12,council,Wyre,E07000128,2025-01-01,2026-11-30,37,37,trees_landscape_ecology,1,3
+2026-12,council,York,E06000014,2023-12-01,2026-11-30,209,208,design_character,145,70
+2026-12,council,York,E06000014,2023-12-01,2026-11-30,209,208,residential_amenity,59,28
+2026-12,council,York,E06000014,2023-12-01,2026-11-30,209,208,highway_parking,29,14
+2026-12,council,York,E06000014,2023-12-01,2026-11-30,209,208,green_belt_open_countryside,20,10
+2026-12,council,York,E06000014,2023-12-01,2026-11-30,209,208,heritage,17,8
+2026-12,council,York,E06000014,2023-12-01,2026-11-30,209,208,living_conditions_future_occupiers,9,4
+2026-12,council,York,E06000014,2023-12-01,2026-11-30,209,208,principle_of_development,4,2
+2026-12,council,York,E06000014,2023-12-01,2026-11-30,209,208,trees_landscape_ecology,4,2
+2026-12,council,York,E06000014,2023-12-01,2026-11-30,209,208,flood_drainage,3,1
+2026-12,council,York,E06000014,2023-12-01,2026-11-30,209,208,insufficient_information,3,1
+2026-12,council,York,E06000014,2023-12-01,2026-11-30,209,208,permitted_development,2,1
+2026-12,council,York,E06000014,2023-12-01,2026-11-30,209,208,neighbouring_land_use_conflict,1,0
+2026-12,councils,,,2023-12-01,2026-11-30,20990,20354,design_character,12006,59
+2026-12,councils,,,2023-12-01,2026-11-30,20990,20354,residential_amenity,6097,30
+2026-12,councils,,,2023-12-01,2026-11-30,20990,20354,insufficient_information,2266,11
+2026-12,councils,,,2023-12-01,2026-11-30,20990,20354,heritage,1862,9
+2026-12,councils,,,2023-12-01,2026-11-30,20990,20354,living_conditions_future_occupiers,1819,9
+2026-12,councils,,,2023-12-01,2026-11-30,20990,20354,permitted_development,1637,8
+2026-12,councils,,,2023-12-01,2026-11-30,20990,20354,green_belt_open_countryside,1635,8
+2026-12,councils,,,2023-12-01,2026-11-30,20990,20354,highway_parking,1531,8
+2026-12,councils,,,2023-12-01,2026-11-30,20990,20354,trees_landscape_ecology,1081,5
+2026-12,councils,,,2023-12-01,2026-11-30,20990,20354,flood_drainage,445,2
+2026-12,councils,,,2023-12-01,2026-11-30,20990,20354,principle_of_development,439,2
+2026-12,councils,,,2023-12-01,2026-11-30,20990,20354,other,54,0
+2026-12,councils,,,2023-12-01,2026-11-30,20990,20354,neighbouring_land_use_conflict,18,0
+2026-12,region,London,,2023-12-01,2026-11-30,6687,6519,design_character,3681,56
+2026-12,region,London,,2023-12-01,2026-11-30,6687,6519,residential_amenity,2215,34
+2026-12,region,London,,2023-12-01,2026-11-30,6687,6519,living_conditions_future_occupiers,987,15
+2026-12,region,London,,2023-12-01,2026-11-30,6687,6519,insufficient_information,956,15
+2026-12,region,London,,2023-12-01,2026-11-30,6687,6519,highway_parking,641,10
+2026-12,region,London,,2023-12-01,2026-11-30,6687,6519,permitted_development,626,10
+2026-12,region,London,,2023-12-01,2026-11-30,6687,6519,heritage,474,7
+2026-12,region,London,,2023-12-01,2026-11-30,6687,6519,trees_landscape_ecology,252,4
+2026-12,region,London,,2023-12-01,2026-11-30,6687,6519,principle_of_development,240,4
+2026-12,region,London,,2023-12-01,2026-11-30,6687,6519,flood_drainage,234,4
+2026-12,region,London,,2023-12-01,2026-11-30,6687,6519,green_belt_open_countryside,101,2
+2026-12,region,London,,2023-12-01,2026-11-30,6687,6519,other,34,1
+2026-12,region,London,,2023-12-01,2026-11-30,6687,6519,neighbouring_land_use_conflict,6,0
+2026-12,region,East of England,,2023-12-01,2026-11-30,3293,3171,design_character,1903,60
+2026-12,region,East of England,,2023-12-01,2026-11-30,3293,3171,residential_amenity,877,28
+2026-12,region,East of England,,2023-12-01,2026-11-30,3293,3171,green_belt_open_countryside,404,13
+2026-12,region,East of England,,2023-12-01,2026-11-30,3293,3171,insufficient_information,343,11
+2026-12,region,East of England,,2023-12-01,2026-11-30,3293,3171,heritage,312,10
+2026-12,region,East of England,,2023-12-01,2026-11-30,3293,3171,permitted_development,259,8
+2026-12,region,East of England,,2023-12-01,2026-11-30,3293,3171,living_conditions_future_occupiers,205,6
+2026-12,region,East of England,,2023-12-01,2026-11-30,3293,3171,highway_parking,191,6
+2026-12,region,East of England,,2023-12-01,2026-11-30,3293,3171,trees_landscape_ecology,134,4
+2026-12,region,East of England,,2023-12-01,2026-11-30,3293,3171,principle_of_development,52,2
+2026-12,region,East of England,,2023-12-01,2026-11-30,3293,3171,flood_drainage,25,1
+2026-12,region,East of England,,2023-12-01,2026-11-30,3293,3171,other,8,0
+2026-12,region,South East,,2023-12-01,2026-11-30,4410,4266,design_character,2332,55
+2026-12,region,South East,,2023-12-01,2026-11-30,4410,4266,residential_amenity,1054,25
+2026-12,region,South East,,2023-12-01,2026-11-30,4410,4266,green_belt_open_countryside,568,13
+2026-12,region,South East,,2023-12-01,2026-11-30,4410,4266,insufficient_information,456,11
+2026-12,region,South East,,2023-12-01,2026-11-30,4410,4266,heritage,440,10
+2026-12,region,South East,,2023-12-01,2026-11-30,4410,4266,trees_landscape_ecology,421,10
+2026-12,region,South East,,2023-12-01,2026-11-30,4410,4266,permitted_development,385,9
+2026-12,region,South East,,2023-12-01,2026-11-30,4410,4266,living_conditions_future_occupiers,274,6
+2026-12,region,South East,,2023-12-01,2026-11-30,4410,4266,highway_parking,267,6
+2026-12,region,South East,,2023-12-01,2026-11-30,4410,4266,flood_drainage,85,2
+2026-12,region,South East,,2023-12-01,2026-11-30,4410,4266,principle_of_development,45,1
+2026-12,region,South East,,2023-12-01,2026-11-30,4410,4266,other,10,0
+2026-12,region,South East,,2023-12-01,2026-11-30,4410,4266,neighbouring_land_use_conflict,3,0
+2026-12,region,Yorkshire and The Humber,,2023-12-01,2026-11-30,2285,2225,design_character,1468,66
+2026-12,region,Yorkshire and The Humber,,2023-12-01,2026-11-30,2285,2225,residential_amenity,726,33
+2026-12,region,Yorkshire and The Humber,,2023-12-01,2026-11-30,2285,2225,heritage,206,9
+2026-12,region,Yorkshire and The Humber,,2023-12-01,2026-11-30,2285,2225,green_belt_open_countryside,188,8
+2026-12,region,Yorkshire and The Humber,,2023-12-01,2026-11-30,2285,2225,highway_parking,172,8
+2026-12,region,Yorkshire and The Humber,,2023-12-01,2026-11-30,2285,2225,insufficient_information,121,5
+2026-12,region,Yorkshire and The Humber,,2023-12-01,2026-11-30,2285,2225,living_conditions_future_occupiers,105,5
+2026-12,region,Yorkshire and The Humber,,2023-12-01,2026-11-30,2285,2225,trees_landscape_ecology,99,4
+2026-12,region,Yorkshire and The Humber,,2023-12-01,2026-11-30,2285,2225,permitted_development,75,3
+2026-12,region,Yorkshire and The Humber,,2023-12-01,2026-11-30,2285,2225,flood_drainage,39,2
+2026-12,region,Yorkshire and The Humber,,2023-12-01,2026-11-30,2285,2225,principle_of_development,26,1
+2026-12,region,Yorkshire and The Humber,,2023-12-01,2026-11-30,2285,2225,neighbouring_land_use_conflict,1,0
+2026-12,region,South West,,2023-12-01,2026-11-30,895,876,design_character,540,62
+2026-12,region,South West,,2023-12-01,2026-11-30,895,876,residential_amenity,202,23
+2026-12,region,South West,,2023-12-01,2026-11-30,895,876,heritage,132,15
+2026-12,region,South West,,2023-12-01,2026-11-30,895,876,insufficient_information,108,12
+2026-12,region,South West,,2023-12-01,2026-11-30,895,876,green_belt_open_countryside,105,12
+2026-12,region,South West,,2023-12-01,2026-11-30,895,876,highway_parking,74,8
+2026-12,region,South West,,2023-12-01,2026-11-30,895,876,permitted_development,71,8
+2026-12,region,South West,,2023-12-01,2026-11-30,895,876,living_conditions_future_occupiers,64,7
+2026-12,region,South West,,2023-12-01,2026-11-30,895,876,trees_landscape_ecology,45,5
+2026-12,region,South West,,2023-12-01,2026-11-30,895,876,flood_drainage,36,4
+2026-12,region,South West,,2023-12-01,2026-11-30,895,876,principle_of_development,8,1
+2026-12,region,South West,,2023-12-01,2026-11-30,895,876,other,2,0
+2026-12,region,North West,,2023-12-01,2026-11-30,2035,1994,design_character,1338,67
+2026-12,region,North West,,2023-12-01,2026-11-30,2035,1994,residential_amenity,672,34
+2026-12,region,North West,,2023-12-01,2026-11-30,2035,1994,insufficient_information,147,7
+2026-12,region,North West,,2023-12-01,2026-11-30,2035,1994,green_belt_open_countryside,145,7
+2026-12,region,North West,,2023-12-01,2026-11-30,2035,1994,heritage,138,7
+2026-12,region,North West,,2023-12-01,2026-11-30,2035,1994,living_conditions_future_occupiers,120,6
+2026-12,region,North West,,2023-12-01,2026-11-30,2035,1994,permitted_development,103,5
+2026-12,region,North West,,2023-12-01,2026-11-30,2035,1994,highway_parking,94,5
+2026-12,region,North West,,2023-12-01,2026-11-30,2035,1994,trees_landscape_ecology,44,2
+2026-12,region,North West,,2023-12-01,2026-11-30,2035,1994,principle_of_development,27,1
+2026-12,region,North West,,2023-12-01,2026-11-30,2035,1994,flood_drainage,14,1
+2026-12,region,North West,,2023-12-01,2026-11-30,2035,1994,neighbouring_land_use_conflict,2,0
+2026-12,region,East Midlands,,2023-12-01,2026-11-30,585,553,design_character,373,67
+2026-12,region,East Midlands,,2023-12-01,2026-11-30,585,553,residential_amenity,162,29
+2026-12,region,East Midlands,,2023-12-01,2026-11-30,585,553,heritage,69,12
+2026-12,region,East Midlands,,2023-12-01,2026-11-30,585,553,insufficient_information,44,8
+2026-12,region,East Midlands,,2023-12-01,2026-11-30,585,553,highway_parking,43,8
+2026-12,region,East Midlands,,2023-12-01,2026-11-30,585,553,trees_landscape_ecology,43,8
+2026-12,region,East Midlands,,2023-12-01,2026-11-30,585,553,living_conditions_future_occupiers,40,7
+2026-12,region,East Midlands,,2023-12-01,2026-11-30,585,553,permitted_development,37,7
+2026-12,region,East Midlands,,2023-12-01,2026-11-30,585,553,principle_of_development,31,6
+2026-12,region,East Midlands,,2023-12-01,2026-11-30,585,553,green_belt_open_countryside,29,5
+2026-12,region,East Midlands,,2023-12-01,2026-11-30,585,553,flood_drainage,10,2
+2026-12,region,East Midlands,,2023-12-01,2026-11-30,585,553,neighbouring_land_use_conflict,3,1
+2026-12,region,West Midlands,,2023-12-01,2026-11-30,748,698,design_character,348,50
+2026-12,region,West Midlands,,2023-12-01,2026-11-30,748,698,residential_amenity,174,25
+2026-12,region,West Midlands,,2023-12-01,2026-11-30,748,698,green_belt_open_countryside,88,13
+2026-12,region,West Midlands,,2023-12-01,2026-11-30,748,698,heritage,87,12
+2026-12,region,West Midlands,,2023-12-01,2026-11-30,748,698,insufficient_information,87,12
+2026-12,region,West Midlands,,2023-12-01,2026-11-30,748,698,permitted_development,80,11
+2026-12,region,West Midlands,,2023-12-01,2026-11-30,748,698,highway_parking,42,6
+2026-12,region,West Midlands,,2023-12-01,2026-11-30,748,698,trees_landscape_ecology,38,5
+2026-12,region,West Midlands,,2023-12-01,2026-11-30,748,698,living_conditions_future_occupiers,21,3
+2026-12,region,West Midlands,,2023-12-01,2026-11-30,748,698,principle_of_development,9,1
+2026-12,region,West Midlands,,2023-12-01,2026-11-30,748,698,neighbouring_land_use_conflict,2,0
+2026-12,region,West Midlands,,2023-12-01,2026-11-30,748,698,flood_drainage,2,0
+2026-12,region,North East,,2023-12-01,2026-11-30,52,52,design_character,23,44
+2026-12,region,North East,,2023-12-01,2026-11-30,52,52,residential_amenity,15,29
+2026-12,region,North East,,2023-12-01,2026-11-30,52,52,green_belt_open_countryside,7,13
+2026-12,region,North East,,2023-12-01,2026-11-30,52,52,highway_parking,7,13
+2026-12,region,North East,,2023-12-01,2026-11-30,52,52,trees_landscape_ecology,5,10
+2026-12,region,North East,,2023-12-01,2026-11-30,52,52,heritage,4,8
+2026-12,region,North East,,2023-12-01,2026-11-30,52,52,insufficient_information,4,8
+2026-12,region,North East,,2023-12-01,2026-11-30,52,52,living_conditions_future_occupiers,3,6
+2026-12,region,North East,,2023-12-01,2026-11-30,52,52,neighbouring_land_use_conflict,1,2
+2026-12,region,North East,,2023-12-01,2026-11-30,52,52,permitted_development,1,2
+2026-12,region,North East,,2023-12-01,2026-11-30,52,52,principle_of_development,1,2
